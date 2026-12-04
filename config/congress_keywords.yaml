@@ -1,0 +1,63 @@
+# Extra pre-filter keywords applied ONLY to Congress.gov candidates, on top of
+# config/keywords.yaml. Congress bills are matched against CRS summaries, which
+# use plain descriptive language ("the bill revises the environmental review
+# process...") rather than advocacy terms like "permitting reform", so the base
+# list misses most of them. Keeping these separate means the other sources'
+# filtering (and LLM spend) is unchanged.
+#
+# Avoid bare "permitting": CRS summaries use it as a verb ("permitting the
+# Secretary to..."). Avoid bare "transmission" (disease transmission) and
+# "land use" (public-lands bills).
+
+state_capacity:
+  - National Environmental Policy Act
+  - NEPA
+  - environmental review
+  - environmental impact statement
+  - environmental impact statements
+  - categorical exclusion
+  - categorical exclusions
+  - permitting process
+  - permitting processes
+  - permitting decisions
+  - permitting timelines
+  - permit applications
+  - Federal Permitting Improvement Steering Council
+  - FAST-41
+  - judicial review of agency actions
+  - federal hiring
+  - civil service
+  - federal procurement
+
+housing_supply:
+  - zoning
+  - housing production
+  - housing construction
+  - residential construction
+  - manufactured housing
+  - homebuilding
+  - accessory dwelling
+  - housing affordability
+
+energy_supply:
+  - electric transmission
+  - transmission line
+  - transmission lines
+  - transmission facilities
+  - transmission projects
+  - interconnection
+  - Federal Energy Regulatory Commission
+  - advanced nuclear
+  - nuclear reactor
+  - nuclear reactors
+  - geothermal
+  - hydropower
+  - electric grid
+  - energy infrastructure
+
+service_provision:
+  - customer experience
+  - digital service
+  - processing times
+  - claims backlog
+  - information technology modernization

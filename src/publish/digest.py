@@ -17,6 +17,7 @@ SOURCE_LABELS = {
     "legiscan": "LegiScan (state legislature)",
     "federal_register": "Federal Register",
     "legistar": "Legistar (municipal)",
+    "congress": "Congress.gov (federal bill)",
 }
 
 

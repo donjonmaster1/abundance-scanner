@@ -28,12 +28,14 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
         run: python -m src.run_weekly
 
-      - name: Commit digest, seen-state, and cost log
+      - name: Commit digest, seen-state, cost log, and hub export
         run: |
           git config user.name "abundance-scanner-bot"
           git config user.email "actions@github.com"
           git add digests/ state/seen.sqlite state/cost_log.csv
+          git add exports/ 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Weekly Abundance Wins scan: $(date -u +%Y-%m-%d)"
           git push

@@ -10,11 +10,21 @@ import yaml
 from src.models import Candidate
 
 CONFIG_PATH = Path(__file__).resolve().parents[2] / "config" / "keywords.yaml"
+CONGRESS_CONFIG_PATH = Path(__file__).resolve().parents[2] / "config" / "congress_keywords.yaml"
 
 
 def load_keywords(path: Path = CONFIG_PATH) -> dict[str, list[str]]:
     with open(path, encoding="utf-8") as f:
         return yaml.safe_load(f)
+
+
+def load_congress_keywords() -> dict[str, list[str]]:
+    """Base keywords plus config/congress_keywords.yaml, for Congress.gov candidates
+    only (CRS summaries use plainer language than the base list expects)."""
+    merged = {category: list(kws) for category, kws in load_keywords().items()}
+    for category, kws in load_keywords(CONGRESS_CONFIG_PATH).items():
+        merged.setdefault(category, []).extend(kw for kw in kws if kw not in merged[category])
+    return merged
 
 
 def _compile_patterns(keywords_by_category: dict[str, list[str]]) -> dict[str, list[tuple[str, re.Pattern]]]:

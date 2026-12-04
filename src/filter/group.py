@@ -17,6 +17,10 @@ from src.models import Candidate
 
 GROUP_THRESHOLD = 3  # jurisdiction+category clusters at or above this size get grouped
 
+# Sources whose items are never grouped: each federal bill is distinct and
+# significant enough to get its own digest entry.
+UNGROUPED_SOURCES = {"congress"}
+
 
 def group_candidates(candidates: list[Candidate]) -> list[Candidate]:
     """Return a new list: jurisdiction+category clusters >= GROUP_THRESHOLD are
@@ -24,11 +28,14 @@ def group_candidates(candidates: list[Candidate]) -> list[Candidate]:
     everything else passes through unchanged. Does not mutate the input.
     """
     buckets: dict[tuple[str, str], list[Candidate]] = defaultdict(list)
+    result: list[Candidate] = []
     for c in candidates:
+        if c.source in UNGROUPED_SOURCES:
+            result.append(c)
+            continue
         category = c.matched_categories[0] if c.matched_categories else "uncategorized"
         buckets[(c.jurisdiction, category)].append(c)
 
-    result: list[Candidate] = []
     for (jurisdiction, category), items in buckets.items():
         if len(items) >= GROUP_THRESHOLD:
             result.append(_make_group(jurisdiction, category, items))

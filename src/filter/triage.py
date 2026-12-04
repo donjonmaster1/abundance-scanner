@@ -28,6 +28,20 @@ SYSTEM_PROMPT = (
     "and give one short sentence why."
 )
 
+# Used only for Congress.gov candidates (triaged in their own batches), so the
+# prompt for every other source is unchanged. Federal bills reaching a chamber
+# vote or committee report is the "major activity" the digest wants to surface,
+# even though the general prompt treats not-yet-enacted bills as NOT.
+CONGRESS_SYSTEM_PROMPT = SYSTEM_PROMPT.replace(
+    "Introduced-but-not-yet-passed bills and purely symbolic actions are NOT wins. ",
+    "Every item is a US Congress bill that just reached a milestone (reported by "
+    "committee, passed a chamber, sent to the President, or became law). Answer WIN "
+    "only if the bill itself would be a substantial Abundance reform and the "
+    "milestone is real progress. Commemorative, naming, land-conveyance, narrow "
+    "local, and routine reauthorization bills with no reform content are NOT wins. ",
+)
+assert CONGRESS_SYSTEM_PROMPT != SYSTEM_PROMPT
+
 RESPONSE_SCHEMA = {
     "type": "object",
     "properties": {
@@ -71,6 +85,7 @@ def triage_batch(
     candidates: list[Candidate],
     client: Anthropic | None = None,
     cost_tracker: CostTracker | None = None,
+    system_prompt: str = SYSTEM_PROMPT,
 ) -> list[Candidate]:
     """Run Haiku triage over candidates in batches. Mutates each candidate's
     triage_verdict/triage_reason and returns the WIN survivors."""
@@ -82,7 +97,7 @@ def triage_batch(
         response = client.messages.create(
             model=MODEL,
             max_tokens=1024,
-            system=SYSTEM_PROMPT,
+            system=system_prompt,
             output_config={"format": {"type": "json_schema", "schema": RESPONSE_SCHEMA}},
             messages=[{"role": "user", "content": _build_prompt(batch)}],
         )

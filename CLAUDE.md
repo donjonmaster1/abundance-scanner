@@ -58,9 +58,9 @@ actual spend starts approaching the ceiling.
 Three-stage pipeline, orchestrated by `src/run_weekly.py`:
 
 ```
-1. SOURCE   → src/sources/{legiscan,federal_register,legistar}.py
-2. FILTER   → src/filter/{keyword_filter,triage,summarize}.py
-3. PUBLISH  → src/publish/digest.py + src/seen_state.py + src/cost_log.py
+1. SOURCE   → src/sources/{legiscan,federal_register,legistar,congress}.py
+2. FILTER   → src/filter/{keyword_filter,triage,group,summarize}.py
+3. PUBLISH  → src/publish/{digest,email_digest,wins_export}.py + src/seen_state.py + src/cost_log.py
 ```
 
 All data flows through the `Candidate` dataclass (`src/models.py`), which
@@ -99,6 +99,26 @@ Titles go through `_clean_title()` in that file — some jurisdictions embed a
 full staff-report memo (Subject/From/Recommendation lines) directly in
 `MatterTitle` instead of a plain title, so the raw field can't just be
 truncated blindly.
+
+**`src/sources/congress.py`** (added 2026-12-04) — federal bills from the
+Congress.gov API (free key from https://api.congress.gov/sign-up/, env
+`CONGRESS_API_KEY`; **skipped with a log line when unset**, so the run is
+unchanged until the key is added locally and as a repo secret). Lists bills
+by `updateDate` (~600/week, 250 per call) and keeps only HR/S/HJRES/SJRES
+whose `latestAction` in the window is a milestone: reported by committee,
+passed House/Senate, sent to President, became law (`MILESTONES` regexes).
+The CRS summary is then fetched for milestone bills only and used as filter/
+triage text. Candidate IDs include the milestone
+(`congress:119-hr-1234:passed-house`) so one bill can resurface at a later
+stage. Congress candidates get three deliberate special cases, all scoped so
+other sources behave exactly as before: extra keywords from
+`config/congress_keywords.yaml` (CRS summaries say "environmental review",
+not "permitting reform"); their own triage batches with
+`CONGRESS_SYSTEM_PROMPT`, which counts chamber passage/committee report as a
+milestone (the base prompt rejects not-yet-enacted bills); and exemption
+from grouping (`UNGROUPED_SOURCES` in group.py). Not yet run against a real
+key: the first live run is the test. `DEMO_KEY` works for spot checks but
+allows only ~10 calls/hour.
 
 Legistar data quality varies by tenant — some client codes in
 `jurisdictions.yaml` may point to low-activity or stale tenants even though
@@ -219,6 +239,18 @@ them bare in new code paths.
     (`"The resend.com domain is not verified"`). Don't reach for it as a
     stopgap; a verified domain (or subdomain) is the only path that works.
 
+- **`src/publish/wins_export.py`** (added 2026-12-04) — merges each run's
+  digest entries into `exports/wins.json`, the machine-readable feed the
+  Abundance Hub website pulls (hub repo `donjonmaster1/abundance-cornucopia`,
+  `scripts/fetch-wins.ts`, daily via a `SCANNER_TOKEN` read-only secret).
+  The JSON format is documented in the module docstring and is the contract
+  between the repos; bump `SCHEMA_VERSION` on breaking changes. Called after
+  the email, best-effort (never raises), and skipped on empty weeks.
+  `python -m src.publish.wins_export --backfill` rebuilds it from
+  `digests/*.md` (already done once for 2026-08-05 → 2026-12-04; those
+  entries have `digest:<hash>` IDs since the markdown doesn't carry the
+  originals).
+
 ## Repo structure (actual)
 
 ```
@@ -231,6 +263,7 @@ abundance-scanner/
 ├── config/
 │   ├── keywords.yaml
 │   ├── jurisdictions.yaml      # 38 verified Legistar client codes
+│   ├── congress_keywords.yaml  # extra keywords for Congress.gov bills only
 │   └── subscribers.yaml        # digest email mailing list (plain addresses)
 ├── src/
 │   ├── models.py                # Candidate dataclass — the shared pipeline object
@@ -240,19 +273,23 @@ abundance-scanner/
 │   ├── sources/
 │   │   ├── legiscan.py
 │   │   ├── federal_register.py
-│   │   └── legistar.py
+│   │   ├── legistar.py
+│   │   └── congress.py          # Congress.gov bill milestones (needs CONGRESS_API_KEY)
 │   ├── filter/
 │   │   ├── keyword_filter.py
 │   │   ├── triage.py            # Haiku pass
 │   │   └── summarize.py         # Sonnet pass
 │   └── publish/
 │       ├── digest.py
-│       └── email_digest.py      # Resend email delivery, live as of 2026-08-10
+│       ├── email_digest.py      # Resend email delivery, live as of 2026-08-10
+│       └── wins_export.py       # exports/wins.json for the hub website
 ├── state/
 │   ├── seen.sqlite               # committed — cross-run dedup state
 │   └── cost_log.csv              # committed — running spend log
 ├── digests/
 │   └── YYYY-MM-DD.md             # one per run date
+├── exports/
+│   └── wins.json                 # committed — cumulative export for the hub site
 └── .github/
     └── workflows/
         └── weekly_scan.yml       # Friday 15:00 UTC cron + workflow_dispatch
@@ -323,4 +360,5 @@ free on a public repo (unlimited Actions minutes) and trivially within the
   domain, verified in Resend). Only one subscriber so far
   (`ate20@georgetown.edu`) — add more by editing `config/subscribers.yaml`
   and pushing. See Stage 3 notes above.
-- **Static site (v2)**: out of scope, not started.
+- **Static site (v2)**: superseded by the Abundance Hub site, which shows
+  wins from `exports/wins.json` (see Stage 3 notes).

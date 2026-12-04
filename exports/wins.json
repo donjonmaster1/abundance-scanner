@@ -1,0 +1,1912 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T22:39:48Z",
+  "wins": [
+    {
+      "id": "digest:8dcbacf5eba01bc7",
+      "title": "On the message and communication, received on August 9, 2023, Docket #1293, from the City Clerk of the filing by the Boston Planning and Development Agency regarding inclusionary zoning changes to…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Boston, MA",
+      "date": "2026-12-04",
+      "status": "Agenda Ready",
+      "url": "https://boston.legistar.com/LegislationDetail.aspx?ID=8275&GUID=A4A38585-84C5-4C29-96A6-A40AE06B3A44",
+      "summary": "The Boston City Council accepted a committee report on a Boston Planning and Development Agency filing to update the city's inclusionary zoning requirements within the Zoning Code, following a 11-1 vote. The move formally advances changes to affordability requirements tied to new housing development citywide.",
+      "significance": "A modest but concrete procedural step toward recalibrating Boston's affordable housing requirements, relevant to developers and housing advocates tracking the city's zoning rules.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-12-04",
+      "items": []
+    },
+    {
+      "id": "digest:d235b1056102eabe",
+      "title": "Introduction and First Reading. Consideration. Passage on First Reading of an Ordinance to amend and reordain Section 3-1406 (FLOOR AREA RATIO) of Article III (RESIDENTIAL ZONE REGULATIONS) of the…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "City of Alexandria, VA",
+      "date": "2026-12-03",
+      "status": "Agenda Ready",
+      "url": "https://alexandria.legistar.com/LegislationDetail.aspx?ID=19674&GUID=DD3A1D41-40A3-4EB6-AF6B-34A6B6F9BF00",
+      "summary": "Alexandria's City Council is holding first reading on an ordinance amending floor area ratio rules in the RMF residential zone, implementing a text amendment tied to affordability requirements approved in November 2026. The change adjusts how much building area is allowed relative to lot size, enabling more housing development while attaching affordability conditions. This is a procedural step toward formally codifying a zoning reform already approved in concept by Council.",
+      "significance": "A modest but concrete step that could unlock additional multifamily housing capacity with affordability strings attached in one of Northern Virginia's denser suburban jurisdictions.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-12-04",
+      "items": []
+    },
+    {
+      "id": "group:dd2bb57f88e654e7",
+      "title": "3 housing supply actions in Phoenix, AZ",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-11-24",
+      "status": "",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36489&GUID=0882C995-AD18-4EC2-8A00-AE232F33646B",
+      "summary": "Phoenix's City Council has three rezoning ordinances up for adoption covering sites in Districts 2, 4, and 7, including the Solis at Norterra PUD and parcels at Indian School Road/18th Place and Elliot Road/59th Avenue. Each enacts a PUD or code amendment that clears zoning hurdles for new development on these sites. Together they represent a routine but steady pipeline of city-approved land-use changes spread across multiple parts of the city.",
+      "significance": "Modest but meaningful step for Phoenix residents and developers, as these zoning approvals unlock multiple sites across the city for new housing and mixed-use projects.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-11-27",
+      "items": [
+        {
+          "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-58-23-4 (Indian School Road and 18th Place PUD) - Northwest Corner of 18th Place and Indian School Road (Ordinance G-7562) - District 4",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36489&GUID=0882C995-AD18-4EC2-8A00-AE232F33646B",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-6-26-2 (Solis at Norterra PUD) - Southeast Corner of North Valley Parkway and Casino Avenue (Ordinance G-7561) - District 2",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36492&GUID=D4FE10A5-BD3C-4C8D-BEB9-B3488E1D21F9",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-23-23-7 - Northwest Corner of Elliot Road and 59th Avenue (Ordinance G-7560) - District 7",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36463&GUID=73911DC9-DA49-4DBE-ABAE-DD6411210FF7",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "digest:865434fe8c39a39b",
+      "title": "A resolution approving an application for the DNA Capacity Enhancement for Backlog Reduction (CEBR) Formula Grants Program from the United States Department of Justice, acting by and through the…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Metro Nashville-Davidson, TN",
+      "date": "2026-11-24",
+      "status": "Resolution",
+      "url": "https://nashville.legistar.com/LegislationDetail.aspx?ID=21520&GUID=EEB7771F-3C0C-455C-A6FD-60C73AD59F2A",
+      "summary": "Metro Nashville-Davidson County approved an application for a U.S. Department of Justice DNA Capacity Enhancement for Backlog Reduction grant, which the Metropolitan Nashville Police Department will use to outsource DNA analysis of property crime cases. The funding is intended to reduce the existing forensic testing backlog, speed up case turnaround, and increase overall lab throughput.",
+      "significance": "A modest but concrete capacity boost for local law enforcement forensics, helping crime victims and prosecutors get faster, more reliable case resolutions.",
+      "categories": [
+        "service_provision"
+      ],
+      "digest_date": "2026-11-27",
+      "items": []
+    },
+    {
+      "id": "digest:52dfc09981741fa6",
+      "title": "C14-2026-0046 - Howard Plaza - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 3127 East Howard Lane (Harris Branch Watershed).…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-11-20",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29614&GUID=5A2FFA79-2D75-421D-80B6-6FC0427638FE",
+      "summary": "The Austin City Council is set to hold a public hearing and vote on rezoning 3127 East Howard Lane from warehouse/limited office to community commercial (GR-CO) zoning, following a recommendation from the Zoning and Platting Commission. The change would allow more intensive commercial development on the site, with a conditional overlay to address site-specific concerns. This is a routine but concrete case of the city loosening land-use restrictions to enable more development on a specific parcel.",
+      "significance": "A modest, parcel-level upzoning that modestly expands commercial development capacity in Austin, illustrative of the incremental zoning changes that cumulatively ease land-use constraints.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-11-20",
+      "items": []
+    },
+    {
+      "id": "digest:b9037009c7c64c2f",
+      "title": "Accuracy of Advertising and Notice of Insured Status",
+      "level": "federal",
+      "source": "federal_register",
+      "source_label": "Federal Register",
+      "jurisdiction": "US Federal — National Credit Union Administration",
+      "date": "2026-11-16",
+      "status": "Rule",
+      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23288/accuracy-of-advertising-and-notice-of-insured-status",
+      "summary": "The NCUA Board finalized a rule eliminating provisions related to the official advertising statement requirements for federally insured credit unions, while leaving official sign display requirements untouched. The change is meant to cut regulatory complexity and reduce compliance burden and costs for credit unions, giving them more flexibility in advertising.",
+      "significance": "A modest deregulatory streamlining that reduces compliance overhead for thousands of credit unions, though it has limited direct public impact beyond cost savings for regulated entities.",
+      "categories": [
+        "service_provision"
+      ],
+      "digest_date": "2026-11-20",
+      "items": []
+    },
+    {
+      "id": "digest:fb18e5fbb4e1c695",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-129-26-4 - Southeast Corner of 2nd Avenue and Indianola Avenue (Ordinance G-7559) - District 4",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-11-13",
+      "status": "Agenda Ready - Planning & Development Department",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36346&GUID=97BA854A-D4C7-4EC7-BE52-68D5CEA276C1",
+      "summary": "Phoenix's City Council held a public hearing and adopted Ordinance G-7559, rezoning a parcel at the southeast corner of 2nd Avenue and Indianola Avenue in District 4. The rezoning changes allowable land use/density on the site, a necessary legal step before new residential development can be built there. This is a routine but concrete local action that unlocks additional housing capacity on a specific infill parcel.",
+      "significance": "A modest but tangible win for housing supply advocates — it removes a zoning barrier to development on one infill site in central Phoenix, typical of the incremental rezonings that add up to more housing capacity citywide.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-11-13",
+      "items": []
+    },
+    {
+      "id": "digest:f2acfae86cd99d88",
+      "title": "Request: Rezoning from R-5A to PRD and Revised Detailed District Development Plan Project Name: Moss Creek Location: 6110 Goalby Drive Owner: Moss Creek Enterprises, LLC Applicant: Moss Creek…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Louisville-Jefferson County Metro, KY",
+      "date": "2026-11-12",
+      "status": "Public Hearing",
+      "url": "https://louisville.legistar.com/LegislationDetail.aspx?ID=46046&GUID=A837B96A-51E8-40D0-961B-3CE6AE5746E2",
+      "summary": "Louisville Metro is holding a public hearing on a rezoning request for the Moss Creek site at 6110 Goalby Drive, shifting it from R-5A to a Planned Residential Development (PRD) designation along with a revised detailed district development plan. The change, requested by Moss Creek Enterprises, LLC, would allow more flexible and likely denser residential development than the current zoning permits. This is a procedural step in the local land-use approval process overseen by Council District 12.",
+      "significance": "A modest but concrete local upzoning that could unlock additional housing units in Louisville if approved, relevant mainly to residents and developers in District 12.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-11-13",
+      "items": []
+    },
+    {
+      "id": "digest:1ffcc71b220f153f",
+      "title": "Rezoning #Z24-043, 5097 N. HAMILTON RD. (43230)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-11-12",
+      "status": "Second Reading",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=139127&GUID=8D6DE82E-D2B4-4711-88DB-E0EE7FB3841C",
+      "summary": "Columbus City Council is considering rezoning an 11-acre parcel on North Hamilton Road from Limited Commercial District to Limited Apartment Residential District. The change would replace commercial-only zoning with multifamily housing capacity on a sizable site. This is a concrete step toward enabling new apartment construction in a northeast Columbus corridor.",
+      "significance": "A meaningful local upzoning that converts commercial land to apartment-eligible zoning, unlocking potential new housing supply on an 11-acre site for Columbus residents.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-11-13",
+      "items": []
+    },
+    {
+      "id": "digest:d6ce293588fd039d",
+      "title": "Cost Standards and Procedures; Purchasing and Property Management",
+      "level": "federal",
+      "source": "federal_register",
+      "source_label": "Federal Register",
+      "jurisdiction": "US Federal — Legal Services Corporation",
+      "date": "2026-11-05",
+      "status": "Rule",
+      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22649/cost-standards-and-procedures-purchasing-and-property-management",
+      "summary": "The Legal Services Corporation finalized a rule that raises the dollar threshold requiring prior approval for recipient spending, clarifies documentation and fundraising-proceeds rules, and gives LSC more flexibility in reviewing prior-approval requests from legal aid grantees. The change reduces administrative paperwork burdens on the nonprofit organizations that use federal funds to provide civil legal aid to low-income Americans, while aiming to keep accountability intact.",
+      "significance": "A modest but real administrative efficiency gain for the federal legal aid system, freeing up staff time at LSC-funded legal aid organizations to focus on client services rather than compliance paperwork.",
+      "categories": [
+        "service_provision"
+      ],
+      "digest_date": "2026-11-06",
+      "items": []
+    },
+    {
+      "id": "digest:f90a6fd4c2b009bd",
+      "title": "Council Variance #CV23-084, 1462-1466 HAMLET ST. (43201)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-11-03",
+      "status": "Passed",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=129295&GUID=6106DFDC-66A8-4F9E-AA32-1A6A86B6EBA1",
+      "summary": "Columbus City Council approved a variance for the property at 1462-1466 Hamlet St. in the Weinland Park/University District area, waiving strict R-4 zoning rules on parking, lot coverage, floor area ratio, lot width, and yard setbacks. The variance allows construction of two single-unit dwellings on each lot instead of one, effectively doubling housing capacity on the site. The council passed it as an emergency measure, allowing immediate effect.",
+      "significance": "A small but concrete example of local zoning flexibility enabling incremental infill housing density in an urban Columbus neighborhood near Ohio State University.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-11-06",
+      "items": []
+    },
+    {
+      "id": "group:ef55db6aa84d1e2f",
+      "title": "3 housing supply actions in Phoenix, AZ",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-10-29",
+      "status": "",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36244&GUID=CE33A6F2-8C08-42C7-81FA-8F57DF492F2F",
+      "summary": "Phoenix's City Council is set to adopt three separate rezoning ordinances across Districts 6 and 8, covering sites at 26th Street/Indian School Road, SR-51/Camelback Road, and 24th Street/Portland Street. These zoning changes clear regulatory pathways for new development on previously constrained parcels, including a planned unit development. Together they represent a steady weekly cadence of incremental land-use approvals rather than one large project.",
+      "significance": "Modest but meaningful for local housing supply, as each rezoning unlocks a specific parcel for higher-value or higher-density use, benefiting developers and future residents in those districts.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-30",
+      "items": [
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-180-25-6 (Rio Rancho PUD) - Southeast Corner of 26th Street and Indian School Road (Ordinance G-7557) - District 6",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36244&GUID=CE33A6F2-8C08-42C7-81FA-8F57DF492F2F",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-92-26-6 - Southeast Corner of SR-51 and Camelback Road (Ordinance G-7555) - District 6",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36210&GUID=B4C0D38F-5EB6-4A27-A251-7230779FCA3C",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-103-26-8 - Southwest Corner of 24th Street and Portland Street (Ordinance G-7558) - District 8",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36316&GUID=90FCE39C-8589-4467-B999-D85CF2CFF91B",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "digest:733ff04c63aac1af",
+      "title": "ORD-MC Amend Sec 656.306 (Medium Density Residential Category), Subpt B (Residential Use Categories & Zoning Districts), Pt 3 (Schedule of District Regulations), Sec 656.432 (Applicability), Subpt C…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Jacksonville, FL",
+      "date": "2026-10-29",
+      "status": "Enacted",
+      "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=6895&GUID=373E7268-5F89-42C8-8CA4-02A9478BAD3B",
+      "summary": "The Jacksonville City Council enacted an ordinance amending its zoning code to revise regulations governing cottages and accessory dwelling units (ADUs), including updates to density categories, architectural standards, and definitions. The change streamlines rules that previously constrained these smaller housing types, making it easier to build them in medium-density residential zones. It passed after amendment through council committees despite a planning commission denial recommendation.",
+      "significance": "A moderate but meaningful win for housing supply advocates, as easing ADU and cottage regulations in a major Florida city can unlock incremental infill housing capacity for homeowners and small developers.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-30",
+      "items": []
+    },
+    {
+      "id": "digest:60c1e56859c4f812",
+      "title": "Single Family Housing Guaranteed Loan Program-Income Producing Accessory Dwelling Unit (ADU) Provisions",
+      "level": "federal",
+      "source": "federal_register",
+      "source_label": "Federal Register",
+      "jurisdiction": "US Federal — Agriculture Department, Rural Housing Service",
+      "date": "2026-10-29",
+      "status": "Rule",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22038/single-family-housing-guaranteed-loan-program-income-producing-accessory-dwelling-unit-adu",
+      "summary": "USDA's Rural Housing Service finalized a rule amending its Single Family Housing Guaranteed Loan Program to permit financing of single-family homes that include income-producing accessory dwelling units, and clarified eligibility for homes with features supporting small home-based businesses. This allows rural borrowers using the guaranteed loan program to build or buy homes with rentable ADUs, adding housing units and income potential without new federal spending programs. It modernizes program rules to match how rural homeowners actually use their properties.",
+      "significance": "A modest but meaningful regulatory fix that unlocks ADU construction financing for rural homeowners, incrementally expanding housing supply and household income options in underserved rural markets.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-30",
+      "items": []
+    },
+    {
+      "id": "digest:c57ba7fc44e31419",
+      "title": "ORD-MC Amend Secs 651.103 (Legislative Intent), 651.104 (Administration), 651.105 (Criteria/Certification), 651.106 (Point(s) of Contact), & 651.107 (Permit & Inspection Expedited), Ch 651 (Expedited…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Jacksonville, FL",
+      "date": "2026-10-23",
+      "status": "Introduced",
+      "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8995&GUID=895A40F1-36A2-4BD5-86D5-F7BB4F98EB7D",
+      "summary": "Jacksonville's City Council introduced an ordinance expanding the city's expedited permitting program to cover more project types, updating administration, criteria, and points of contact, and establishing a formal fee schedule (including an 'exceptional project' fee) with revenue directed into the Affordable Housing Special Revenue Fund. It also directs the Legislative Services Division to keep online fee schedules current. The measure is sponsored at the Mayor's request and has an upcoming public hearing.",
+      "significance": "A concrete permitting-process reform that could speed up development approvals citywide while creating a dedicated, self-funding revenue stream for affordable housing—benefiting developers, permit applicants, and housing programs alike.",
+      "categories": [
+        "state_capacity"
+      ],
+      "digest_date": "2026-10-23",
+      "items": []
+    },
+    {
+      "id": "digest:63a2942fda5ee953",
+      "title": "An ordinance amending the Somerville Zoning Ordinance to establish the Upzoning Overlay (UO) District at Davis Square, Porter Square, and Ball Square.",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Somerville, MA",
+      "date": "2026-10-23",
+      "status": "Referred for Recommendation",
+      "url": "https://somervillema.legistar.com/LegislationDetail.aspx?ID=35231&GUID=F100F564-8842-4F89-9920-A7052BC84D68",
+      "summary": "Somerville is considering an ordinance to create an Upzoning Overlay District covering the Davis Square, Porter Square, and Ball Square neighborhoods, which would allow denser residential and mixed-use development near these transit hubs. The measure has been referred for recommendation, marking a procedural step toward increasing the city's housing capacity in transit-accessible areas. If adopted, it would relax existing zoning restrictions to permit more housing units in some of the city's most walkable, transit-connected commercial districts.",
+      "significance": "A meaningful step for a dense Boston-area suburb to legalize more housing near transit, potentially easing regional supply constraints if it clears the remaining approval process.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-23",
+      "items": []
+    },
+    {
+      "id": "digest:d960e436f30fd1d2",
+      "title": "Rezoning #Z25-011, 1696 N. HAGUE AVE. (43204)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-10-22",
+      "status": "Second Reading",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=137849&GUID=409B6937-6535-4ED1-9EDC-21A20441AA81",
+      "summary": "The Columbus City Council is considering rezoning 8.34 acres at 1696 N. Hague Avenue from Rural (R) to Apartment Residential (AR-1) district, clearing the way for multifamily housing development on the west side of the city. The parcel is located near Trabue Road, in an area previously restricted to low-density or rural use. This is currently at second reading status, a procedural step before final council vote.",
+      "significance": "A modest but concrete upzoning that converts underused rural land into apartment-capable land, directly adding to Columbus's housing supply pipeline amid regional growth pressure.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-23",
+      "items": []
+    },
+    {
+      "id": "digest:042074db5825c660",
+      "title": "1201 Rice St Rezoning",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "St. Paul, MN",
+      "date": "2026-10-22",
+      "status": "Agenda Ready",
+      "url": "https://stpaul.legistar.com/LegislationDetail.aspx?ID=53179&GUID=3EF4A2DD-D6AC-4E73-AECF-56661CCE28FB",
+      "summary": "The St. Paul City Council is considering an application from Rice Holding Co LLC to rezone a parcel at 1201 Rice Street from T2 traditional neighborhood district to B3 general business district, amending the city's zoning map accordingly. The change allows more intensive commercial and mixed-use development, including greater housing density, on the site than the prior zoning permitted.",
+      "significance": "A modest but concrete local upzoning that removes a regulatory barrier to denser development on a single parcel in St. Paul, illustrating incremental zoning reform at the city level.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-23",
+      "items": []
+    },
+    {
+      "id": "digest:57d8ea5b2280d35c",
+      "title": "Rezoning – 100 E Cromwell Street, 200 E Cromwell Street, 300 E Cromwell Street, Block 1053, Lot 009A, and Block 1053, Lot 001E FOR the purpose of changing the zoning for the properties known as 100 E…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Baltimore, MD",
+      "date": "2026-10-20",
+      "status": "In Committee",
+      "url": "https://baltimore.legistar.com/LegislationDetail.aspx?ID=10726&GUID=80A9CEAE-6A47-4315-94EA-E3ACB02A7F7A",
+      "summary": "The Baltimore City Council is considering a bill to rezone several parcels on E Cromwell Street from the PC-2 district to the less restrictive PC-3 district. The change would increase allowable development intensity on these properties, potentially enabling more housing or mixed-use construction. The measure is currently in committee and has not yet been finalized.",
+      "significance": "A modest but concrete step toward expanding development capacity on a handful of parcels, which could incrementally boost housing or mixed-use supply in the area if enacted.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-23",
+      "items": []
+    },
+    {
+      "id": "digest:4a47c6c0f12185de",
+      "title": "Rezoning – 1 E Mount Vernon Place and 600 Saint Paul Street FOR the purpose of changing the zoning for the properties known as 1 E Mount Vernon Place (Block 0536, Lot 001) and 600 Saint Paul Street…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Baltimore, MD",
+      "date": "2026-10-20",
+      "status": "In Committee",
+      "url": "https://baltimore.legistar.com/LegislationDetail.aspx?ID=10722&GUID=95457E4D-0913-4EA5-AAB9-2C3D60744A97",
+      "summary": "The Baltimore City Council is considering a rezoning of 1 E Mount Vernon Place and 600 Saint Paul Street from the OR-2 (office-residential) district to the more flexible C-2 (commercial) district. The measure is currently in committee and would give these downtown parcels broader allowable uses and greater development potential. This is a procedural step toward enabling redevelopment rather than a finalized approval.",
+      "significance": "A modest but concrete step that, if passed, would unlock more flexible commercial/mixed-use redevelopment potential for two downtown Baltimore parcels.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-23",
+      "items": []
+    },
+    {
+      "id": "digest:9e3e4f045d80493a",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-24-26-7 (SWC State Route 202 & Lower Buckeye Road PUD) - Southeast Corner of 63rd Avenue and Lower Buckeye Road (Ordinance G-7553) -…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-10-16",
+      "status": "Agenda Ready - Planning & Development Department",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36240&GUID=0229D14B-8ECE-4844-B8C5-8BA5773AF9EB",
+      "summary": "The Phoenix City Council held a public hearing and adopted Ordinance G-7553, approving rezoning application Z-24-26-7 for a Planned Unit Development at the southeast corner of 63rd Avenue and Lower Buckeye Road, near State Route 202, in District 7. The rezoning shifts the parcel from its prior restrictive designation to a PUD framework, enabling more flexible and likely denser development on the site. This type of action typically clears a key regulatory hurdle for new housing or mixed-use construction to proceed.",
+      "significance": "A modest but concrete local zoning win that unlocks a specific parcel in southwest Phoenix for new development, benefiting the surrounding District 7 community and future residents.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-16",
+      "items": []
+    },
+    {
+      "id": "digest:5bf562f4867348c1",
+      "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-2-26--Z-101-07-5 - Approximately 345 Feet East of the Northeast Corner of 75th Avenue and Weldon Avenue (Ordinance G-7552) - District 5",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-10-16",
+      "status": "Agenda Ready - Planning & Development Department",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36172&GUID=860BED1E-F083-4293-92FE-825DA3AD6971",
+      "summary": "The Phoenix City Council is set to adopt an ordinance (G-7552) rezoning a parcel located about 345 feet east of 75th Avenue and Weldon Avenue in District 5, changing the land use designation to allow for increased residential development. This action is part of the city's Planning & Development process to formally approve zoning changes that enable new housing construction. Rezonings like this are a necessary administrative step before developers can build denser or different types of housing on a given site.",
+      "significance": "A modest but concrete step that unlocks additional buildable housing capacity on a specific parcel in Phoenix's District 5, benefiting local residents and developers seeking to add housing supply.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-16",
+      "items": []
+    },
+    {
+      "id": "group:990e589ffa367f62",
+      "title": "10 housing supply actions in Charlotte, NC",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Charlotte, NC",
+      "date": "2026-10-15",
+      "status": "",
+      "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30201&GUID=38E5B353-A393-4FFE-B98A-441802311219",
+      "summary": "Charlotte's City Council has ten rezoning petitions from a mix of private developers, automotive and retail companies, and apartment operators (including Mid-America Apartments) teed up as 'Agenda Ready' for an October 15, 2026 hearing. The batch spans commercial, mixed-use, and multifamily residential projects across the city, representing a steady pipeline of land-use approvals moving toward a decision point.",
+      "significance": "A sizable slate of simultaneous rezoning cases advancing to hearing suggests meaningful near-term potential for new housing and commercial development capacity in Charlotte, benefiting future residents and the local tax base if approved.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-16",
+      "items": [
+        {
+          "title": "Rezoning Petition: 2026-044 by Hendrick Automotive Group",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30201&GUID=38E5B353-A393-4FFE-B98A-441802311219",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2025-086 by Pence Road Development LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30184&GUID=F6AD2FDE-4BCD-4234-8DF0-A4E5C5FB0E33",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2026-042 by Eminent Investments LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30185&GUID=FB2A935B-0155-4ACE-947B-D2F2D4A94098",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2024-143 by Panorama Development, LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30188&GUID=33A4973D-359F-42D1-8C30-2F0965E72667",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2026-027 by C4 Investments, LLC dba Crosland Southeast",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30189&GUID=8CB636CF-3A97-4814-8AD0-469EC4395353",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2026-030 by Olympia & Wright LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30190&GUID=C36ECD91-529F-4955-981C-04B757D25127",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2026-034 by Sam's Mart, LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30191&GUID=235515E3-2045-4DB4-95E4-FA11AE8D16AF",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2026-050 by Mid-America Apartments, L.P.",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30192&GUID=FDFC12CB-D4AE-4DF3-90BB-C3122F185334",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2025-137 by Blue Azalea Asset Management, LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30197&GUID=53AD3CBE-B75B-4B20-A472-F00225292F95",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Rezoning Petition: 2025-011 by Garrison Road Holdings, LLC",
+          "url": "https://charlottenc.legistar.com/LegislationDetail.aspx?ID=30196&GUID=6D8B09DD-B8D7-4783-AC49-324574F55FF8",
+          "status": "Agenda Ready",
+          "date": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "digest:5d9462e58f6c482f",
+      "title": "Resolution authorizing the Commissioner of City Development to enter into a three-party agreement with the Daniel W. Hoan Foundation, Inc. and Narvarte Development, LLC, for the development and…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Milwaukee, WI",
+      "date": "2026-10-15",
+      "status": "In Committee",
+      "url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75057&GUID=50F1BDEF-7A9E-431E-85FD-95FCD72896A6",
+      "summary": "Milwaukee's Commissioner of City Development is being authorized to enter a three-party agreement with the Daniel W. Hoan Foundation and Narvarte Development to create and license two pre-approved accessory dwelling unit (ADU) design packages for public use. This move aims to lower design and permitting barriers for homeowners and builders seeking to add ADUs, making it easier and cheaper to build additional housing units on existing lots. The resolution is currently in committee review.",
+      "significance": "A modest but practical step that could meaningfully reduce cost and complexity for Milwaukee homeowners adding ADUs, helping incrementally expand the city's housing supply.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-16",
+      "items": []
+    },
+    {
+      "id": "digest:ae564ee867e590ae",
+      "title": "Rezoning #Z19-023, 6181 THOMPSON ST. (43235)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-10-14",
+      "status": "Passed",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=115878&GUID=4822AA4E-FE98-4B7F-BE0A-88A0D446F1FB",
+      "summary": "Columbus City Council approved rezoning of an 8.26-acre parcel on Thompson Street from a mix of commercial, rural residential, and planned unit development designations to Limited Apartment Residential. The change clears the way for multifamily housing construction on land previously restricted to lower-density or commercial uses.",
+      "significance": "A modest but concrete upzoning that adds buildable capacity for apartments in a Columbus suburb, incrementally easing local housing constraints.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-16",
+      "items": []
+    },
+    {
+      "id": "digest:9ec4a205cc5aaddf",
+      "title": "Rezoning #Z24-024, 4970 LINDORA DR. (43232)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-10-14",
+      "status": "Passed",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=134365&GUID=6B37CB10-18C9-40E7-B58D-2E3633A34B98",
+      "summary": "The Columbus City Council approved a rezoning of a 0.92-acre parcel at 4970 Lindora Drive from C-4 Commercial District to L-AR-1 Limited Apartment Residential District. This change converts underused commercial land at the corner of Lindora and Carbondale Drives into land legally available for apartment construction. It's a small but concrete example of local upzoning that removes a regulatory barrier to adding housing units.",
+      "significance": "A modest but real win for housing supply in a single Columbus neighborhood, enabling multifamily development on a site previously restricted to commercial use.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-16",
+      "items": []
+    },
+    {
+      "id": "digest:c96b16d4c1d62fbb",
+      "title": "C14-2026-0026 - Phoenix Motor Works - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 1125 and 1127 West 6th Street (Lady Bird Lake…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-10-09",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29289&GUID=8148C6D7-F446-41F1-B8DF-FCD6FAA3EF19",
+      "summary": "The Austin City Council is set to approve a rezoning of two parcels at 1125 and 1127 West 6th Street from a mixed-use commercial district to a limited industrial service district with planned development area provisions. The change, requested by applicant Phoenix Motor Works and recommended by both city staff and the Planning Commission, allows for more flexible industrial and development uses on the site. This type of rezoning can facilitate new investment and redevelopment near Lady Bird Lake.",
+      "significance": "A modest but useful land-use change that increases development flexibility for a specific site, primarily benefiting the applicant and signaling incremental progress in Austin's zoning modernization efforts.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-09",
+      "items": []
+    },
+    {
+      "id": "digest:56c1299c6b973e16",
+      "title": "C14-2026-0019 - Dalton Airport Overlay Rezoning - Conduct a public hearing and approve an ordinance amending City Code Title 25 by zoning property locally known as 1019 Dalton Lane (Carson Creek…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-10-09",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29290&GUID=765119C1-5885-437A-98B0-12D688BF6ADB",
+      "summary": "The Austin City Council is set to hold a public hearing and vote on rezoning a parcel at 1019 Dalton Lane from interim-rural residence to limited industrial service with a conditional overlay, near the Dalton Airport in the Carson Creek Watershed. The applicant, HPI Acquisition LLC, sought the change to enable industrial-use development on the site. Staff and the Zoning and Platting Commission recommend approval with conditions attached.",
+      "significance": "A modest but concrete land-use change that unlocks industrial development capacity on a single parcel, primarily relevant to the property owner and local economic development rather than housing supply directly.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-09",
+      "items": []
+    },
+    {
+      "id": "digest:e36d9bbb373ee791",
+      "title": "ORD-Q Rezoning at 12605 & 12607 Gillespie Ave & 12536 Camden Rd, btwn New Berlin Rd & I-295 - (5.90± Acres) - RLD-60 to RLD-40 - Jacksonville Homes, LLC (R.E. # 106978-0000, 106978-0050 &…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Jacksonville, FL",
+      "date": "2026-10-08",
+      "status": "Enacted",
+      "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7234&GUID=A05508AB-618E-41A1-AA0C-0018BDD96410",
+      "summary": "Jacksonville City Council approved a rezoning for roughly 5.9 acres near New Berlin Road and I-295 from RLD-60 to RLD-40, allowing Jacksonville Homes, LLC to build at higher residential density than previously permitted. The ordinance passed despite a denial recommendation from the local community planning advisory committee, following multiple public hearings and amendments. This shifts the site toward smaller-lot, higher-density single-family housing.",
+      "significance": "A modest but concrete density increase that adds buildable housing capacity in a growing Jacksonville corridor, benefiting future homebuyers and the local housing market.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-09",
+      "items": []
+    },
+    {
+      "id": "digest:1819ebe278623dd9",
+      "title": "Rezoning – 505 E 28th Street, 507 E 28th Street, and 515 E 28th Street FOR the purpose of changing the zoning for the properties known as 505 E 28th Street (Block 4071, Lot 020), 507 E 28th Street…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Baltimore, MD",
+      "date": "2026-10-05",
+      "status": "In Committee",
+      "url": "https://baltimore.legistar.com/LegislationDetail.aspx?ID=10527&GUID=9930B9E7-6D89-4C25-AB35-8A271BC4A9DF",
+      "summary": "Baltimore's City Council is considering a bill to rezone three parcels on E 28th Street from R-7 (residential) to IMU-1 (industrial mixed-use), which would allow a broader range of uses including mixed-use development on the sites. The measure is currently in committee and has not yet passed. Rezoning to a mixed-use designation typically opens the door to denser residential and commercial development than straight residential zoning allows.",
+      "significance": "A modest but meaningful step for a small set of parcels that could enable more flexible, potentially higher-density development in a Baltimore neighborhood, pending committee and council approval.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-09",
+      "items": []
+    },
+    {
+      "id": "group:f5e999e478a15bd4",
+      "title": "3 housing supply actions in Phoenix, AZ",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-10-01",
+      "status": "",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36010&GUID=8D152220-82E3-45B2-8253-E8BBE5D50384",
+      "summary": "Phoenix advanced three separate rezoning actions this week, including a PCD major amendment near I-17 and Grandview Road, ordinance adoption for a rezoning at 28th Street and Rose Garden Lane, and final adoption of the Elliot 202 PUD rezoning near 59th Avenue and Elliot Road. These actions span Districts 2 and 3 and move multiple development sites through the entitlement process, clearing zoning hurdles for future housing and mixed-use projects.",
+      "significance": "Routine but steady procedural progress like this is how cities unlock land for new housing and development, and three simultaneous rezonings signal meaningful pipeline activity for builders and residents across Phoenix districts.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-02",
+      "items": [
+        {
+          "title": "Formal Action - PCD Major Amendment - Rezoning Application Z-104-L-75-3 - Southeast Corner of Interstate 17 and Grandview Road - District 3",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=36010&GUID=8D152220-82E3-45B2-8253-E8BBE5D50384",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-80-26-2 - Southwest Corner of 28th Street and Rose Garden Lane (Ordinance G-7550) - District 2",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35980&GUID=AEC064BD-02BF-4CC8-B726-DD1D08736DA3",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-72-22-8 (Elliot 202 PUD) - Southeast Corner of 59th Avenue and Elliot Road (Ordinance G-7110)",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=25955&GUID=CF87953C-F079-4734-9EF1-0C0E77A04291",
+          "status": "Adopted",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "id": "digest:916e04e51b0b7ff9",
+      "title": "AEC Rezoning",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Madison, WI",
+      "date": "2026-10-01",
+      "status": "Council New Business",
+      "url": "https://madison.legistar.com/LegislationDetail.aspx?ID=102891&GUID=3642E96F-44EE-4532-8E9C-6882DC71B23D",
+      "summary": "The Madison Common Council is considering a rezoning of a city-owned parcel at 34 Fairgrounds Drive from Parks & Recreation (PR) zoning to Regional Mixed-Use (RMX) zoning. This change would allow the site to be developed with a mix of housing, retail, and commercial uses instead of being restricted to park-related purposes. The item is before the Council as new business, with the ordinance creating two new zoning sections to implement the change.",
+      "significance": "If approved, this rezoning removes a regulatory barrier to development on a city parcel, a modest but tangible step toward enabling new housing and mixed-use construction in Madison's District 14.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-02",
+      "items": []
+    },
+    {
+      "id": "digest:15aadc216b923baa",
+      "title": "Consideration of Vesting Tentative Tract Map No. 6294; Planned Development Permit Application No. P25-03555; and related Environmental Assessment No. T-6294/P25-03555 for approximately 27.34 acres of…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Fresno, CA",
+      "date": "2026-10-01",
+      "status": "Agenda Ready",
+      "url": "https://fresno.legistar.com/LegislationDetail.aspx?ID=21969&GUID=C3147FBA-88C1-45F6-9B89-F4A912124811",
+      "summary": "The Fresno City Council is set to approve Vesting Tentative Tract Map No. 6294 and a related Planned Development Permit, subdividing 27.34 acres near North Grantland and West Barstow Avenues into a 187-lot single-family residential development. The approval includes adoption of a Mitigated Negative Declaration under CEQA and modifications to RS-5 zoning standards—reducing minimum lot sizes and setbacks while allowing increased lot coverage—to enable the denser subdivision design. The Planning and Development Department's action clears the way for construction to proceed.",
+      "significance": "This is a meaningful local win for housing supply, as it greenlights nearly 200 new single-family lots through zoning flexibility and streamlined environmental review in a growing Central Valley city.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-10-02",
+      "items": []
+    },
+    {
+      "id": "group:9d65e8d4524c044f",
+      "title": "16 housing supply actions in Phoenix, AZ",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-09-24",
+      "status": "",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=29776&GUID=7D51E8C7-ED0D-415B-9A97-ADFF4B5664D5",
+      "summary": "Phoenix City Council adopted 16 separate rezoning ordinances in late September, spanning nearly every council district from downtown Central Avenue to outlying areas near Cave Creek Road and Dove Valley Road. These actions clear zoning barriers for a wide range of parcels, enabling new residential and mixed-use development across the city. The sheer volume in a single week reflects a steady pipeline of site-specific approvals rather than one landmark project.",
+      "significance": "A broad, citywide batch of zoning approvals like this incrementally but meaningfully expands the legal pathway for new housing and development across Phoenix's neighborhoods.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-25",
+      "items": [
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-91-23-2 - Approximately 250 Feet West of the Southwest Corner of Cave Creek Road and Quail Avenue (Ordinance G-7277)",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=29776&GUID=7D51E8C7-ED0D-415B-9A97-ADFF4B5664D5",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-39-24-2 - Northwest Corner of 34th Street and Phelps Road (Ordinance G-7305)",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=30320&GUID=55BA8C28-2665-4A30-B85C-8FCC75414C2B",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-157-24-3 - Approximately 1,080 Feet North of the Northeast Corner of the I-17 Freeway and Thunderbird Road (Ordinance G-7385) - District…",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=32000&GUID=20B217DC-7ECC-4F8A-9CDA-9142C5F8A450",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-81-25-2 - Approximately 200 Feet West of the Southwest Corner of 64th Street and Bell Road (Ordinance G-7440) - District 2",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=33360&GUID=88311B8E-0BF7-4EDF-AAF9-7E37802E479B",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-69-25-8 - Approximately 300 Feet North of the Northeast Corner of 43rd Avenue and Baseline Road (Ordinance G-7430) - District 8",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=33227&GUID=D803EB85-70A5-40C0-AA16-A74C8DFA9C0C",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-SP-4-25-2 - Approximately 400 Feet South of the Southeast Corner of the 29th Avenue Alignment and Dove Valley Road (Ordinance G-7489) -…",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=34229&GUID=F866F8E2-5752-42C3-AA4E-3EEE7B5C97FB",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-162-24-8 - Approximately 230 Feet East of the Southeast Corner of 7th Street and Elwood Street (Ordinance G-7382) - District 8",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=31999&GUID=DABB43A2-B3B5-488D-9D1B-28A62A72BB36",
+          "status": "Adopted",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-25-25-4 - Approximately 670 Feet East of the Northeast Corner of 12th Street and Campbell Avenue (Ordinance G-7410) - District 4",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=32889&GUID=A6DFC261-A62E-48E2-B594-F0F3A0701DD5",
+          "status": "Adopted",
+          "date": "2026-09-23"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-144-25-7 - Northeast Corner of Central Avenue and Jackson Street (Ordinance G-7492) - District 7",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=34235&GUID=8D883CA5-EF16-49F3-B0C6-A8F8F5ECBB2F",
+          "status": "Adopted",
+          "date": "2026-09-23"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-161-25-6 - Approximately 1,000 Feet South and 150 Feet East of the Southwest Corner of 51st Street and Piedmont Road (Ordinance G-7487) -…",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=34199&GUID=0FA99ADF-A49A-44D5-9ECE-8906520BCBEE",
+          "status": "Adopted",
+          "date": "2026-09-23"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-35-25-7 - Approximately 554 Feet South of the Southeast Corner of 69th Avenue and Van Buren Street (Ordinance G-7413) - District 7",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=32926&GUID=5C6F40B9-AD0C-4050-A4ED-CFDA04F9E5B1",
+          "status": "Adopted",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-25--Z-25-25-4 - Approximately 165 Feet West of the Northwest Corner of 13th Place and Campbell Avenue (Ordinance G-7476) - District 4",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=33928&GUID=458029A8-B1A5-4895-86C9-EF06E9C826D5",
+          "status": "Adopted",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-167-24-4 - Approximately 95 Feet East of the Northeast Corner of 2nd Avenue and Osborn Road (Ordinance G-7411) - District 4",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=32901&GUID=80D00345-64E6-4DE6-B6EC-694C3DEF6049",
+          "status": "Adopted",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-146-24-4 - Northeast Corner Black Canyon Highway and Indianola Avenue (Ordinance G-7409) - District 4",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=32875&GUID=226D155D-4C2D-4B23-90EB-545F7CAA1053",
+          "status": "Adopted",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-164-24-3 - Southwest Corner of Cave Creek Road and Peoria Avenue (Ordinance G-7387) - District 3",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=32021&GUID=034782FC-CABF-43C9-9E94-F4EA63609D15",
+          "status": "Adopted",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "(CONTINUED FROM NOVEMBER 13, 2024) - Public Hearing and Ordinance Adoption - Rezoning Application Z-74-24-6 - Northeast Corner of 21st Street and Turney Avenue (Ordinance G-7319) - District 6",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=30873&GUID=CF2D18E3-E37C-4EB8-B6C8-1780B4223CD2",
+          "status": "Passed",
+          "date": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "id": "digest:c05ce357cf411feb",
+      "title": "C14-2026-0048 - 1801, 1803, and 1805 West 35th Street - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 1801, 1803, and 1805 West…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-09-18",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29011&GUID=74A884BA-1A0B-424B-A53B-EFFBCB974071",
+      "summary": "The Austin City Council is set to hold a public hearing on a rezoning request for three parcels at 1801, 1803, and 1805 West 35th Street, converting them from limited office (LO-NP) to neighborhood commercial-conditional overlay (LR-CO-NP) zoning. Both city staff and the Planning Commission recommend approval. The change allows a wider range of commercial and mixed-use development on the site, which sits in the Shoal Creek Watershed near central Austin.",
+      "significance": "A small but concrete zoning change that expands allowable commercial and mixed-use development on an infill site, incrementally supporting Austin's broader push to increase development capacity in centrally located neighborhoods.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-18",
+      "items": []
+    },
+    {
+      "id": "digest:791b6949040058ba",
+      "title": "C14-2026-0052 - Springdale Road and East Martin Luther King Jr. Boulevard Multifamily Zoning - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-09-18",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29077&GUID=FA22B04C-6845-4B72-ABCE-67D374B9464D",
+      "summary": "Austin's City Council is set to hold a public hearing and vote on rezoning four parcels near Springdale Road and East MLK Jr. Boulevard from single-family townhouse/condo zoning to moderate-high density multifamily zoning. The land is owned by David Chapel Missionary Baptist Church, and both city planning staff and the Planning Commission recommend approval. The change would allow significantly denser multifamily housing to be built on the site.",
+      "significance": "A modest but concrete upzoning that removes regulatory barriers to denser housing near a major East Austin corridor, benefiting future residents and easing local housing supply constraints.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-18",
+      "items": []
+    },
+    {
+      "id": "group:8b4a56f6764dd147",
+      "title": "3 housing supply actions in Louisville-Jefferson County Metro, KY",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Louisville-Jefferson County Metro, KY",
+      "date": "2026-09-17",
+      "status": "",
+      "url": "https://louisville.legistar.com/LegislationDetail.aspx?ID=39175&GUID=EAD1791F-9978-4D2D-B7EF-20EE002B7225",
+      "summary": "Louisville Metro is advancing three separate rezoning actions this week: a 6.4-acre R-4-to-PEC rezoning for the Maple Crossing project, a large area-wide rezoning of the Russell/Beecher Terrace corridor from residential to downtown commercial form district on over 35 acres, and a multi-property area-wide rezoning in Jeffersontown Commerce Park shifting land from residential/industrial to planned employment center zoning. Together these moves touch dozens of parcels and reflect a push to modernize zoning to allow more flexible, denser, and mixed-use development across multiple districts.",
+      "significance": "These rezonings, especially the large-scale Russell area-wide change tied to public housing redevelopment, could unlock significant new housing and mixed-use capacity in Louisville, benefiting both residents awaiting redevelopment and future occupants of denser infill projects.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-18",
+      "items": [
+        {
+          "title": "Request: Rezoning from R-4 to PEC on 6.4 acres, Detailed District Development Plan, and Binding Elements Project Name: Maple Crossing Location: 2211 Tucker Station Rd. Owner: Adam Koch Applicant…",
+          "url": "https://louisville.legistar.com/LegislationDetail.aspx?ID=39175&GUID=EAD1791F-9978-4D2D-B7EF-20EE002B7225",
+          "status": "Public Hearing",
+          "date": "2026-09-17"
+        },
+        {
+          "title": "Request: Change in form district from TN to DT and change in zoning from R-7 to C-2 on 35.38 acres Project Name: Russell Area-Wide Rezoning Location: 1000 W Jefferson St (Beecher Terrace Housing…",
+          "url": "https://louisville.legistar.com/LegislationDetail.aspx?ID=39274&GUID=2763FBE8-01CA-4348-83B7-282AB5527A4C",
+          "status": "Reported to Council",
+          "date": "2026-09-17"
+        },
+        {
+          "title": "Request: Area Wide Change in Zoning from R-4, M-1, and M-2 to PEC for multiple properties in the Jeffersontown Commerce Park Project Name: Jeffersontown PEC Rezoning Location: Multiple Properties…",
+          "url": "https://louisville.legistar.com/LegislationDetail.aspx?ID=41174&GUID=94DDA965-D888-48E4-B721-0D1B89AD22E8",
+          "status": "Public Hearing",
+          "date": "2026-09-17"
+        }
+      ]
+    },
+    {
+      "id": "digest:85e7003c2c550485",
+      "title": "Message and order authorizing the City of Boston to accept and expend the amount of Two Hundred Eighty-Eight Thousand Two Hundred Twenty-One Dollars ($288,221.00) in the form of a grant, the FY25 DNA…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Boston, MA",
+      "date": "2026-09-17",
+      "status": "Referred",
+      "url": "https://boston.legistar.com/LegislationDetail.aspx?ID=43325&GUID=8C5C8DEB-5B16-4946-A72A-F1A693902FDA",
+      "summary": "The Boston City Council received a message and order authorizing the Police Department to accept a $288,221 federal DOJ grant under the FY25 DNA Capacity Enhancement and Backlog Reduction Program. The funding will pay for two new Criminalist positions, overtime, lab supplies, equipment, and continuing education for the department's forensic lab. This aims to reduce DNA testing backlogs and expand forensic lab throughput.",
+      "significance": "A modest but concrete capacity boost for Boston's forensic lab that should speed up DNA case processing for police investigations and prosecutors.",
+      "categories": [
+        "service_provision"
+      ],
+      "digest_date": "2026-09-18",
+      "items": []
+    },
+    {
+      "id": "digest:768bc377324be0ad",
+      "title": "C14-2025-0065 - 4302 Nuckols Crossing - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 4302, 4304 1/2, and 4316 Nuckols Crossing…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-09-11",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29044&GUID=8EA3A7D7-9272-4DD7-BBBE-66592DC63B01",
+      "summary": "Austin's City Council is set to vote on rezoning three parcels on Nuckols Crossing Road from single-family (SF-2) to medium-density multifamily (MF-3) zoning, with a conditional overlay recommended by both city staff and the Planning Commission. This change allows the property owner, KB Nuckols LLC, to build significantly more housing units than current single-family zoning permits. The rezoning follows a public hearing process and has already cleared planning commission review.",
+      "significance": "A modest but concrete example of incremental upzoning that enables denser housing on a specific site, contributing to Austin's broader effort to expand multifamily housing supply near existing neighborhoods.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-11",
+      "items": []
+    },
+    {
+      "id": "digest:61ac1992d16bc85f",
+      "title": "C14-2025-0094 - 2117 W 49th St. and 4709 Rosedale Ave. Multifamily - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 2117 West 49th…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-09-11",
+      "status": "Agenda Ready",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29128&GUID=D22DB42F-26A7-4042-BDFD-6D15717E2859",
+      "summary": "Austin's City Council will hold a public hearing on rezoning two parcels at 2117 W 49th St. and 4709 Rosedale Ave., owned by Austin ISD, from single-family (SF-3) to the highest-density multifamily category (MF-6-CO). Both city staff and the Zoning and Platting Commission recommend approval, despite a valid petition opposing the change. If approved, the site could support significantly more housing units than current zoning allows.",
+      "significance": "A modest but concrete upzoning that, if approved over neighborhood opposition, signals city willingness to convert underused school-district land into denser housing near central Austin.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-11",
+      "items": []
+    },
+    {
+      "id": "digest:526eaab6e59e7598",
+      "title": "LDR-194-2026",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Prince George's County, MD",
+      "date": "2026-09-11",
+      "status": "introduction and referral",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=19459&GUID=823FF65A-39C1-4AF8-9BEC-D104CE92BB55",
+      "summary": "The Prince George's County Council introduced a resolution to legally bridge the gap between Maryland's state-mandated deadline for local accessory dwelling unit (ADU) laws and the actual enactment date of the County's own ADU legislation. This ensures the county remains compliant with state law while it finalizes local rules permitting ADUs like backyard cottages and basement apartments. It's a procedural but necessary step toward enabling more ADU construction countywide.",
+      "significance": "A modest but concrete step that clears the legal path for Prince George's County homeowners to add ADUs, incrementally expanding the region's housing supply.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-11",
+      "items": []
+    },
+    {
+      "id": "digest:be1f74c14d1440db",
+      "title": "[Contract Supplement] Approval of Online Application Services",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Sacramento, CA",
+      "date": "2026-09-10",
+      "status": "Agenda Ready",
+      "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21544&GUID=115F5D5E-58F1-4E43-A42B-C2CC666F43F9",
+      "summary": "The City of Sacramento is set to approve a contract supplement for online application services, modernizing how residents and businesses submit applications to the city. This moves a previously paper-based or in-person process online, reducing friction and processing time for permits, licenses, or other city services. The item is scheduled for consideration as part of the city council's agenda.",
+      "significance": "A modest but tangible operational upgrade that should speed up permit and application processing for Sacramento residents and businesses, though the exact scope of services affected is not detailed.",
+      "categories": [
+        "service_provision"
+      ],
+      "digest_date": "2026-09-11",
+      "items": []
+    },
+    {
+      "id": "group:5d6f77c65e1f6d2f",
+      "title": "10 housing supply actions in Phoenix, AZ",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-09-04",
+      "status": "",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35831&GUID=2CD05E94-9B7D-4C17-9418-61F1164F4D16",
+      "summary": "Phoenix's City Council has a slate of 10 rezoning ordinances up for adoption spanning six council districts, including a Meritage Homes planned unit development at 15th Avenue and Baseline Road and other PUD and site-specific rezonings near I-17/Rose Garden Lane, 44th Street corridors, and multiple infill parcels. Collectively these actions clear zoning hurdles for new residential and mixed-use development across a broad geographic swath of the city.",
+      "significance": "A batch of 10 simultaneous rezoning approvals is a meaningful, citywide signal that Phoenix is systematically unlocking land for new housing construction across multiple districts, benefiting future residents and developers alike.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-04",
+      "items": [
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-152-25-8 (20th Street & Jones Avenue PUD) - Northeast Corner of 20th Street and Jones Avenue (Ordinance G-7546) - District 8",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35831&GUID=2CD05E94-9B7D-4C17-9418-61F1164F4D16",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-112-25-8 (Meritage Homes - 15th Ave. and Baseline Rd. PUD) - Approximately 995 Feet South of the Southeast Corner of 15th Avenue and…",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35830&GUID=2EDAD0DA-27C5-4654-87B9-49447BB2FABA",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-79-26-8 - Approximately 100 Feet East of the Northeast Corner of 19th Avenue and Lincoln Street (Ordinance G-7545) - District 8",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35806&GUID=A0084451-BB26-48D2-99A8-F05E358B0A83",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-35-26-6 - Approximately 400 Feet East of the Southeast Corner of 16th Street and Maryland Avenue (Ordinance G-7544) - District 6",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35789&GUID=3B09201E-D5D5-46D0-A5D8-9428EE6781CB",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-198-25-6 - Approximately 100 Feet South of the Southeast Corner of 44th Street and Clarendon Avenue (Ordinance G-7542) - District 6",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35782&GUID=9A974349-14D4-4E9B-92B0-342400934809",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-58-26-1 - Southwest Corner of I-17 and Rose Garden Lane (Ordinance G-7540) - District 1",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35688&GUID=D049B054-2166-4EDC-9A92-1A36E3FB49EC",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-36-26-1 - Approximately 450 Feet South of the Southwest Corner of 15th Avenue and Whispering Wind Drive (Ordinance G-7539) - District 1",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35687&GUID=AC5518CD-EC19-4E3A-9092-0457672AD65F",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-34-26-3 - Northwest Corner of 8th Street and Townley Avenue (Ordinance G-7538) - District 3",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35679&GUID=1A7D0D30-5DEB-4633-A42C-E44DD4E73291",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application Z-30-26-1 - Approximately 425 Feet East of the Southeast Corner of 51st Avenue and Union Hills Drive (Ordinance G-7537) - District 1",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35678&GUID=8C80ABB3-E941-4172-9EE3-FB8C3DAF7C59",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        },
+        {
+          "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-39-21-6 - Approximately 830 Feet North of the Northeast Corner of 44th Street and Osborn Road (Ordinance G-7536) - District 6",
+          "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35451&GUID=200AEA8A-02A4-40C9-B8CD-5B4E2248A9E9",
+          "status": "Agenda Ready - Planning & Development Department",
+          "date": "2026-09-04"
+        }
+      ]
+    },
+    {
+      "id": "digest:6deb7b7214fe33f9",
+      "title": "LDR-186-2026",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Prince George's County, MD",
+      "date": "2026-08-31",
+      "status": "Presentation and referral",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=19429&GUID=B6186F50-A8FA-4765-8F92-1ABCB8B82DA9",
+      "summary": "Prince George's County, MD introduced LDR-186-2026, a comprehensive bill establishing rules for accessory dwelling units (ADUs), covering rental requirements, a ban on short-term rentals of ADUs, and standards addressing tree canopy, impervious surface, and septic system rules. The bill was presented and referred for further council review rather than adopted. It represents a structured framework intended to legalize and regulate ADUs as a form of added housing supply.",
+      "significance": "If enacted, this would give homeowners a clear, legal path to build ADUs, modestly expanding housing supply and affordable rental options in the county.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-04",
+      "items": []
+    },
+    {
+      "id": "digest:6d4dc9d8c3ce2ff5",
+      "title": "LDR-13-2026",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Prince George's County, MD",
+      "date": "2026-08-31",
+      "status": "Presentation and referral",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=18675&GUID=94588756-F3C3-437A-9FC1-D82AD6C56DD9",
+      "summary": "Prince George's County, MD introduced the Commercial Reinvestment and Innovation Projects Act of 2026, which would create a streamlined, alternative development review and appeal process for projects in designated Regional Transit Districts and Local Transit Centers under the county's Plan 2035 General Plan. The goal is to cut permitting friction and spur economic growth and development near transit hubs. This item was just presented and referred, so it is an early-stage proposal, not yet enacted.",
+      "significance": "If passed, this could meaningfully speed up approvals for transit-oriented commercial and housing projects in a major DC-area county, benefiting developers and transit-adjacent residents alike.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-09-04",
+      "items": []
+    },
+    {
+      "id": "group:f5180345ddb911cc",
+      "title": "10 housing supply actions in Austin, TX",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Austin, TX",
+      "date": "2026-08-28",
+      "status": "",
+      "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28945&GUID=D7E2173B-BB62-49DE-9718-10962D2362EB",
+      "summary": "Austin's City Council and Zoning and Platting Commission are advancing ten separate rezoning cases across the city, including several that convert single-family or limited-office parcels to multifamily and mixed-use commercial designations. Notable items include upzonings for multifamily near Shoal Creek and Williamson Creek, mixed-use conversions at Circle C and Eastside Hub, and commercial reclassifications along MLK Blvd and Airport Blvd. Collectively these actions incrementally expand allowable density and commercial flexibility across multiple watersheds and neighborhoods.",
+      "significance": "A modest but broad-based week of zoning liberalization that, taken together, chips away at single-family-only restrictions and opens the door to more housing and mixed-use development across Austin's core and suburban tracts.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-28",
+      "items": [
+        {
+          "title": "C14-2026-0049 - 7217 McNeil Drive Zoning Change - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 7217 McNeil Drive (Rattan Creek…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28945&GUID=D7E2173B-BB62-49DE-9718-10962D2362EB",
+          "status": "Agenda Ready",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "C14-2025-0064 - Circle C Tract 110 - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 11010 1/2 South Mopac Expressway Southbound…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28946&GUID=3FDFF377-B27D-4142-A24C-7832E8D37CF6",
+          "status": "Agenda Ready",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "C14-2026-0038 - CV Oakland Bungalows - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 1409, 1411, and 1413 West 6th Street (Lady…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28947&GUID=FAE0EB4C-D1E3-4C24-B6AF-8E83CAC55CE5",
+          "status": "Agenda Ready",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "C14-2025-0094 - 2117 W 49th St. and 4709 Rosedale Ave. Multifamily - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 2117 West 49th…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28949&GUID=DA22C04A-B80C-47A2-8974-34A6DBA8DACD",
+          "status": "Agenda Ready",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "C14-2025-0089 - 1120 and 1122 S Capital of Texas Highway - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 1120, 1120 1/2, 1122…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=29042&GUID=C4AAC95E-943A-410A-8229-88F147456CC1",
+          "status": "Agenda Ready",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "C14-2026-0007 - Eastside Hub - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 6301 FM 969 Road and 4609 Ed Bluestein Service Road…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28732&GUID=EFD7ED86-AC7E-4D6E-A447-485866D2F604",
+          "status": "Agenda Ready",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "C14-2026-0005 - Family Affair Liquor Store - Approve second and third readings of an ordinance amending City Code Title 25 by rezoning a portion of the property locally known as 4503 East Martin…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28733&GUID=0FCCFAFE-024D-4250-8431-470F421150D6",
+          "status": "Agenda Ready",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "C14-2025-0065 - 4302 Nuckols Crossing - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 4302, 4304 1/2, and 4316 Nuckols Crossing…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28735&GUID=AAA4C08F-E572-41B6-87B0-F3D65E1E0B60",
+          "status": "Agenda Ready",
+          "date": "2026-08-26"
+        },
+        {
+          "title": "C14-2026-0029 - 9807 Middle Fiskville - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 9807 Middle Fiskville Road (Little Walnut…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=28773&GUID=48BC33BC-AF3E-4E9B-B6AA-92FAE42B2274",
+          "status": "Agenda Ready",
+          "date": "2026-08-25"
+        },
+        {
+          "title": "C14-2022-0070 - Springdale Commercial Tract 2 Amended - Conduct a public hearing and approve an ordinance amending City Code Title 25 by rezoning property locally known as 1113 Airport Boulevard…",
+          "url": "https://austintexas.legistar.com/LegislationDetail.aspx?ID=19753&GUID=F5A3B7AC-2FE4-4FD9-9CB7-8AD666A4C764",
+          "status": "Agenda Ready",
+          "date": "2026-08-25"
+        }
+      ]
+    },
+    {
+      "id": "group:c7fff37ba84827cd",
+      "title": "90 housing supply actions in Jacksonville, FL",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Jacksonville, FL",
+      "date": "2026-08-28",
+      "status": "",
+      "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8614&GUID=5BC8E500-4004-42AE-9BDA-5328AF1C26A0",
+      "summary": "Jacksonville's City Council pushed through roughly 90 land-use ordinances in a single week, rezoning and amending the Comprehensive Plan's Future Land Use Map across dozens of parcels citywide. The bulk of actions convert agricultural, rural-residential, or low-density land to higher-density residential, commercial, business-park, and industrial designations, enabling projects ranging from a 1,000-unit single-family PUD and multiple multi-family/townhome developments to affordable senior housing, business parks, and warehouse/light-industrial sites. Several PUDs specifically add residential capacity (cottage homes, townhomes, apartments) or convert underused commercial/institutional land to housing.",
+      "significance": "This is a large-scale, routine-but-cumulatively-significant unlocking of land-use capacity that will materially expand Jacksonville's housing and commercial/industrial development pipeline over the coming years, benefiting builders, employers, and residents seeking new housing options.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-28",
+      "items": [
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Gate Pkwy, Btwn Burnt Mill Rd & Point Meadows Dr - (10.64± Acres) - RBI to CGC - Gate Ventures, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8614&GUID=5BC8E500-4004-42AE-9BDA-5328AF1C26A0",
+          "status": "Awaiting Mayor's Signature",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD-Q Rezoning at 4730 Spring Glen Rd, Btwn I-95 & Englewood Ave - (0.35± Acres) - RLD-60 to CRO - Rick Warming & Stacey Warming (R.E. # 127932-0005 (Portion)) (Appl # Z-7186) (Dist. 5-J. Carlucci)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8613&GUID=3597801A-B78B-499C-8B7D-E9235AA5FF9C",
+          "status": "Enacted",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 4730 Spring Glen Rd, Btwn I-95 & Englewood Ave - (0.35± Acres) - LDR to RPI - Rick Warming & Stacey Warming (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8612&GUID=352486D8-2F44-4AD1-8012-1A68301A1A25",
+          "status": "Awaiting Mayor's Signature",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD-Q Rezoning at 4427 Emerson St, Btwn Emerson St & Bills Rd - (0.37± Acres) - CRO to CCG-1 - 4427 Emerson, LLC (R.E. # 135938-0000 (Portion)) (Small-Scale Appl # L-6117-26C) (Dist. 5-J. Carlucci)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8611&GUID=8A89D2F8-E5A1-4F85-94FF-ED1A9C972A06",
+          "status": "Enacted",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 4427 Emerson St, Btwn Emerson St & Bills Rd - (0.37± Acres) - RPI to CGC - 4427 Emerson, LLC (R.E. # 135938-0000…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8610&GUID=F738101A-0CD4-4571-8EF1-B93FB4D14113",
+          "status": "Awaiting Mayor's Signature",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD-Q Rezoning at 7080 Wheat Rd, Btwn Demaggio Rd & George Wood Ln W - (0.73± Acres) - RR-Acre to RLD-50 - Hoose Homes and Investments, LLC (R.E. # 014464-0010) (Appl # Z-7219) (Dist. 14-Johnson)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8616&GUID=2EAA2C92-8E41-49AD-8745-5FDEDD5A95E0",
+          "status": "Enacted",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Gate Pkwy, Btwn Burnt Mill Road & Point Meadows Dr - (15.46± Acres) - PUD (2015-240-E) to PUD to Permit Commercial Uses & a Plant Nursery on the Property, as Described in Gate…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8615&GUID=823502BC-C076-4036-9DDE-D48A641C5EE4",
+          "status": "Enacted",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "ORD-Q Rezoning at 5308 Lambing Rd, btwn 103rd St & Firetower Rd - (1.38± Acres) - CO & CCG-1 to CCG-2 - Lambing Road Trust (R.E. # 013463-0000) (Dist. 12-White) (Nagbe) (LUZ) (PD & PC Apv) (Companion…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7971&GUID=CC2A02D7-757C-4654-AE70-D3A7F59A304F",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 137 Brookview Dr N, btwn Atlantic Blvd & Atlas Dr - (1.38± Acres) - CCG-1 to PUD, to Permit Flex-Warehouse Uses & Other Commercial & Business Park Uses, as Described in the…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7968&GUID=703FCEC8-7EEC-451F-BF33-18B4789201B0",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 St. Johns Bluff Rd S, btwn Beach Blvd & Alden Rd - (2.45± Acres) - CRO to PUD, to Permit Office, Warehouse, & Light Manufacturing Uses, as Described in the PACA Investments PUD -…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7967&GUID=0D9200A3-8EE7-4DA8-BA97-1C6C054E96A6",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 St Johns Bluff Rd S, btwn Beach Blvd & Alden Rd - (2.45± Acres) - RPI to BP - PACA Investments, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7966&GUID=498E0F9D-0DF0-4843-B2FC-D65D5935149C",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 New Brandy Branch Rd, btwn New Brandy Branch Rd & US 301 Bypass - (3.69± Acres) - CCG-1 & AGR to PUD, to Permit Commercial Uses, as Described in the Brandy Branch PUD - New Brandy…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7965&GUID=5B65CE47-F94D-4B3A-850F-70ECAE780831",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 New Brandy Branch Rd, btwn Brandy Branch Rd & US 301 Bypass - (2.49± Acres) - AGR to CGC & NC - Elsie M. Loyd…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7964&GUID=E79C7E29-79B7-4E02-9E51-AAE33F3BD3EA",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 & 6916 103rd St, btwn I-295 & Norde Dr W - CCG-1 & CCG-2 to PUD, to Permit Up to 110 Multi-Family, Townhouse or Rowhouse Residential Dwelling Units & Related Amenities &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7890&GUID=DA9EFB01-913C-47D7-BA05-0177EEB5717E",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Cedar Bay Rd, btwn Main St N & Cedar Branch Rd - (11.58± Acres) - RR-Acre to RLD-60 - Industrial Park Investments, Inc. (R.E. # 108552-0000) (Dist. 2-Gay) (Jamieson) (LUZ) (PD &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7779&GUID=7E4281BB-5427-497F-8375-2EFEC13DA21F",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Philips Hwy, btwn St. Augustine Rd E & Emerson St - (5.14± Acres) - CCG-2 to PUD, to Permit Automobile/Vehicle Garage Condominiums & General Commercial Uses, as Described in the…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8003&GUID=C58DF812-9217-480B-B34F-A2A6E61AB330",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 11193 St. Johns Industrial Pkwy, West of St. Johns Bluff Rd S - (1.7± Acres) - IBP to PUD, to Permit Office & Business Park Uses, as Described in the Chef’s Garden of Jacksonville…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8002&GUID=A2FA74EB-BCF5-41AA-AFFC-E4319C7AFD69",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Airport Rd, btwn International Airport Blvd & Ranch Rd - (2.47± Acres) - CCG-1 to CCG-2 - Ammar Shakhtour (R.E. # 019352-0200) (Dist. 8-Gaffney, Jr.) (Jamieson) (LUZ) (PD & PC…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7969&GUID=2268CAF6-69D5-41A1-B1AA-A3E9DF77E926",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Tresca Rd, btwn Atlantic Blvd & Tresca Rd - (4.28± Acres) - PUD & RMD-D to CSV & IL - Iron Forge Property, LLC (R.E. # 162883-0350, 162883-0006 & 162879-2000 (Portion)) (Appl #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8030&GUID=26E94A05-8DAB-44A2-BB77-17EBCC400BA9",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Tresca Rd, btwn Atlantic Blvd & Tresca Rd - (3.59± Acres) - MDR & BP to LI - Iron Forge Property, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8029&GUID=98E3B7A0-7DCD-4D52-84E7-E9E8B29C741F",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 2078 Rogero Rd, btwn Rogero Rd & Pine Summit Dr - (0.35± Acres) - CO to RO - Master Builder LLC (R.E. # 118185-0000) (Dist. 1-Amaro) (Mehta) (LUZ) (PD & PC Apv) (Ex-Parte: CMs…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8004&GUID=5AFDD7A4-B64A-4037-AB53-A41814252AC5",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 3062 Percy Rd, btwn Lem Turner Rd & Williard Ln - (17.99± Acres) - RR-Acre to RLD-50 - Daymon J. Johnson & Barbara J. Johnson, as the Trustees of the Johnson Living Trust (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7970&GUID=849B3018-8A09-41E4-A1B1-1EE666927A7C",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 11153 Beach Blvd, btwn Desalvo Rd & Cortez Rd - (6.82± Acres) - RLD-60 & CCG-2 to PUD, to Permit Commercial Uses, as Described in the 11153 Beach Boulevard PUD - My Jax, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7594&GUID=8069F7E1-5D02-4DEB-844F-83359F3DF50A",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 11153 Beach Blvd, btwn Desalvo Rd & Cortez Rd - (1.81± Acres) - LDR to CGC - My Jax, LLC (R.E. # 163505-0050 (Portion))…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7593&GUID=DD2F52DE-A800-483C-93CA-5386D6A2A748",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Utsey Rd, West of Utsey Rd & North of Moncrief Rd W - (9.56± Acres) - AGR to RR-Acre - Dexter Bennett (R.E. # 002938-0030 & 002955-0100) (Appl # L-6059-25C) (Dist. 12-White) (Cox)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8077&GUID=AB7796EF-7203-467E-8C67-B14230AE2939",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 5022 Gate Pkwy, West of Gate Pkwy & North of Validus Dr - (27.08± Acres) - IBP to PUD, to Permit Office & Business Park Uses, as Described in 5022 Gate Parkway PUD - PUD Subj to…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8075&GUID=4DFD3A4A-37AB-452D-BDA9-B6A6FAD6F816",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 5348 Moncrief Rd, at the Corner of Glenvale Rd & Moncrief Rd - (3.38± Acres) - RLD-60 to CRO - Clara White Mission, Inc. (R.E. # 030094-0010) (Dist. 10-Pittman) (Abney) (LUZ) (PD &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8073&GUID=B9AD5417-751B-4BE8-8420-B54EEB618BE3",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 10060 Skinner Lake Dr, N of J. Turner Butler Blvd & W of Gate Pkwy btwn Skinner Lake Dr & J. Turner Blvd E on-ramp - (7.30± Acres) - PUD (1997-446-E) to PUD, to Include Medical…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8066&GUID=0C4A66F3-63F6-4812-8887-4F8B0C9D512D",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Brady Rd & 12245 Brady Rd, btwn Brady Rd & Orange Picker Rd - (3.14± Acres) - RR-Acre to RLD-90 - Joseph Coppedge, Lisa Coppedge & Lorraine Court, LLC (R.E. # 105725-0000 &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8065&GUID=B9315000-BC32-481D-AC78-10DEB26B827B",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Parete Rd S & 0 Arnold Rd, South of Gold Star Family Pkwy btwn Lannie Rd & International Airport Blvd - (508.42± Acres) - PUD to PUD, to Permit a Residential Subdivision with a…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8062&GUID=D5B5407A-0371-4EC7-96AE-0371F1BDF163",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Arnold Rd, South of Gold Star Family Pkwy btwn Kite Rd & Lannie Rd - (10.90± Acres) - LI to LDR - Arnold Road Propco…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8061&GUID=910E010F-5E69-4831-B770-1B7F48FFB26E",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Port Jacksonville Pkwy, at the NE Corner of Alta Dr & Port Jacksonville Pkwy - (29.87± Acres) - PUD to PUD, to Permit Commercial & Industrial Uses, as Described in the Northpoint…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8058&GUID=B91ADC34-2329-43C3-A13F-86DD0659D59C",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Port Jacksonville Pkwy, at the NE Corner of Alta Dr & Port Jacksonville Pkwy - (29.87± Acres) - LDR to LI on 27.47±…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8057&GUID=8C84F841-BA07-419B-A27D-7D789D209067",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 5975 Park St, btwn Ellis Rd S & Snug Harbour Ln - (0.64± Acres) - PBF-2 to RLD-60, Millennial Christian Schools, Inc. (R.E. # 067222-0100 (Portion)) (Appl # L-6094-26C) (Dist.…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8140&GUID=8419C923-FCFB-4F45-A123-4DDECD2C1DC7",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 5975 Park St, btwn Ellis Rd S & Snug Harbour Ln - (0.64± Acres) - PBF to LDR - Millennial Christian Schools, Inc. (R.E.…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8139&GUID=5270B0D8-9006-455E-BDBE-89E7746D33D3",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Zoo Pkwy, btwn Busch Dr N & Eastport Rd - (42.58± Acres) - IW to IL, Eagle LNG Partners Jacksonville, LLC (R.E. # 108816-0030 (Portion)) (Appl # L 6093-25C) (Dist. 2-Gay) (Batteh)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8138&GUID=27EFA3D8-702A-4C7E-AB30-437DE4794013",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Zoo Pkwy, btwn Busch Dr N & Eastport Rd - (42.58± Acres) - WD-WR to LI - Eagle LNG Partners Jacksonville, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8137&GUID=71E2D6D5-75B8-441F-BE79-3D59F7B08F3E",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 10028 Heckscher Dr, East of Heckscher Dr & North of Ft. George Rd - (1.28± Acres) - CCG-2 to PUD, to Permit Commercial Storage Facility, Generally, for Family & Personal Use, but…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8113&GUID=78F1431E-2F83-40B7-9A23-300C3609DDA2",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Sherrington St, btwn Clifton St & Olustee St - (0.11± Acres) - RLD-60 to RMD-A - K3 Advantages, LLC (R.E. # 048162-0010) (Dist. 10-Pittman) (Nagbe) (LUZ) (PD & PC Apv) (Companion…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8194&GUID=612CC615-A269-4798-8C4B-B991A7AFA9A2",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 2124, 2144, 2200, & 2220 Southside Blvd, btwn Southside Service Rd & Corporate Sq Blvd - (4.43± Acres) - RLD-60 to IBP, - Orion Christopher Likins and Miriam Margaret Templeman…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8190&GUID=F39122F8-54BD-44AD-9AF8-17933CEE087D",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 2124, 2144, 2200, & 2220 Southside Blvd, btwn Southside Service Rd & Corporate Sq Blvd - (4.43± Acres) - LDR to BP-…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8189&GUID=1CC0E1DC-5BAA-465F-AA81-1E92B227425A",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Mccargo St N, btwn Nevada St & Driggers St - (1.82± Acres) - RR-Acre to RLD-60 - Ryrad Home Builders, Inc. (R.E. # 006093-0010) (Dist. 12-White) (Nagbe) (LUZ) (PD & PC Apv)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8141&GUID=1288C009-AEF7-4446-9C3A-B7C219BE4831",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 9702 Historic Kings Rd S, btwn Robin Rd & Lourcey Rd - (1.98± Acres) - RLD-70 & RR-Acre to IBP - Eduardo Cesar De Santana & Sandra Santana (R.E. # 149120-0012) (Appl # L-6084-25C)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8072&GUID=3DD1D011-467F-4F78-957D-7D96395CB2E0",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 9702 Historic Kings Rd S, btwn Robin Ln & Lourcey Rd - (1.98± Acres) - LDR to BP - Eduardo Cesar De Santana & Sandra…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8071&GUID=D00B3537-58CC-411D-8E53-40614E50638E",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Hemlock St, 3640 Hemlock St, 3653 Newcomb Rd & 3707 Newcomb Rd, btwn Newcomb Rd & Hemlock St - (14.17± Acres) - RMD-A to PUD, to Permit a Residential Subdivision to Contain Max of…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8064&GUID=5923DB60-E5A4-40E7-B6FF-19ADE3D274AB",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 903 University Blvd N, at the NE Corner of the Intersection of University Blvd N & Arlington Expy - (18.27± Acres) - PUD (2021-196-E) to PUD, to Permit a Mix of Commercial…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8232&GUID=91DF8083-DFCB-4B9C-8DCB-3E6C513CE287",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Edgewood Ave & 0 Moncrief Rd, btwn Ave B & Moncrief Rd - (5.84± Acres) - CN to CCG-1 (3.72± Acres) & RLD-60 to CN (2.12± Acres) - Edgewood & Moncrief, LLC (R.E. # 026473-0000 &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8229&GUID=51A8CD5B-15D4-49E3-B0B4-37F7444E19B1",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Edgewood Ave & 0 Moncrief Rd, btwn Ave B & Moncrief Rd - (5.84± Acres) - RPI to CGC (3.72± Acres) & MDR to RPI (2.12±…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8228&GUID=9EF959BD-C628-421A-B8D7-7722A7FA6A6B",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 3010 Leon Rd, btwn Anniston Rd & Leon Rd - (2.3± Acres) - RLD-60 to IBP - Sharron Rose Berk Trust (R.E. # 164128-0010 (Portion)) (Appl # L-6087-25C) (Dist. 4-Carrico) (Cox) (LUZ)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8227&GUID=D09D7448-8C5F-40C8-BA24-A7E15170AC40",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 3010 Leon Rd, btwn Anniston Rd & Leon Rd - (2.3± Acres) - LDR to BP- Sharron Rose Berk Trust (R.E. # 164128-0010…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8226&GUID=8A9B368A-9113-4AF9-BD17-D48792DE39F2",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 5735 Morse Ave, 5807 Morse Ave, & 6750 Seaboard Ave, btwn Seaboard Ave & Aline Rd - (9.70± Acres) - RR-Acre to PUD, to Permit a Max of 89 Single Family Units, as Described in the…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8056&GUID=B52B502A-7DA0-4140-852D-87B730EB14AC",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 5735 Morse Ave, 5807 Morse Ave, & 6750 Seaboard Ave, btwn Seaboard Ave & Aline Rd - (9.70± Acres) - LDR to MDR with…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8055&GUID=B9E59EBC-C253-4BCF-95A5-6FBCF73152D8",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 6926 Garden St, btwn Iowa Ave & Old Kings Rd - (1.04± Acres) - CRO to CN - Joel Arreguin-Aguilar (R.E. # 003968-0010) (Dist. 8-Gaffney, Jr.) (Mehta) (LUZ) (PD & PC Apv) 9/23/25 CO…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=7830&GUID=471205F9-8608-42DE-A8C7-06961A676447",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Owens Rd, at the Corner of Owens Rd & Ranch Rd - (4.62± Acres) - PUD (2024-0823-E) to PUD, to Permit Add’l Permissible Uses Currently Allowed as an Exception, Including Senior…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8280&GUID=5236E87A-35BF-4EAF-B9D6-3750CAF4A120",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0, 3301 & 3323 Almeda St, btwn 23rd St W & 26th St W - (1.01± Acres) - RLD-60 to RLD-50 - TSG Construction, LLC (R.E. # 084307-0040, 084307-0050, 084307-0060 & 084307-0070) (Appl #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8279&GUID=7BAC8ED3-CBE3-4452-B2AC-58DD6BEF6109",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Wilson Blvd, btwn Old Middleburg Rd N & Paleface Pl - (2.62± Acres) - PUD (2024-0666-E) to PUD, to Clarify Permitted Uses & Expand sq ft by 6,785 sq ft of Non-Residential Floor…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8278&GUID=F897238F-06BC-4488-AE29-ED289E2E3DD1",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 1005 Mcduff Ave & 0 Commonwealth Ave, at the NE Corner of the Intersection of Mcduff Ave & Commonwealth Ave - CCG-2 (0.17± Acre) & RLD-60 (0.10± Acre) to CRO - Nzabarinda Estate…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8231&GUID=04052E12-DEB8-40C8-8697-BFE104D62EFB",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Commonwealth Ave, btwn Mcduff Ave & Westbrook Cir - (0.10± Acres) - LDR to MDR- Nzabarinda Estate Invest, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8230&GUID=861A79CE-915D-4085-AF11-148E3086DB1D",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 7599 Southside Blvd, btwn Whippoorwill Ln & Validus Dr - (11.88± Acres) - RR-Acre to PBF-1 - JEA (R.E. # 167742-0067) (Appl # Z-6978) (Dist. 11-Arias) (Abney) (LUZ) (PD & PC Apv)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8343&GUID=6FCC18CE-A359-4BC5-A954-7B2557326B00",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 962 St. Johns Bluff Rd N, btwn Jorick Rd & Lone Star Rd - (0.18± Acre) - CN to CCG-1 - Bold City Construction, LLC (R.E. 163349-0010) (Appl Z-7046) (Dist. 2-Gay) (Cox) (LUZ) (PD &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8380&GUID=96D9BC0E-3819-40A5-8C2E-581BC8394F19",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 2228 Bulls Bay Hwy, on the W Side of Bulls Bay Hwy & N of Commonwealth Ave - (9.63± Acres) - RR-Acre & RLD-120 to RLD-60 - Dale Holt & Kenneth Holt, LLC (R.E. 004552-0020) (Appl…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8387&GUID=0615FCBC-84EE-4742-80D4-BA26DEE80FD2",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 11662 Flynn Rd, btwn Benjamin Rd & Loretto Rd - (1.24± Acres) - RR-Acre to RLD-90 - Kalil Land LLC (R.E. # 105676-0100) (Appl Z-6844) (Dist. 6-Boylan) (Cox) (LUZ) (PD & PC Apv)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8385&GUID=CE344D20-54A4-479B-A249-5585F77BDB80",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 3157 5th St W, at the Corner of Melson Ave & 5th St W - (0.37± Acre) - RLD-60 to CN - Beacon Financial Group, Inc. (R.E. # 048725-0000) (Appl Z-6843) (Dist. 9-Clark-Murray) (Batteh)…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8379&GUID=2D3A9901-5EE8-4248-9C52-D82199E28D1A",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0, 5108, 5114, 5116, 5124 & 5136 San Jose Blvd, W of San Jose Blvd & N of University Blvd W - (3.14± Acres) - RLD-90 to PUD to Permit Single-Family Dwellings with 80 ft Min Lot…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8378&GUID=D8ED03FF-8FBE-4B6B-A263-5708E861EBA1",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 2449 University Blvd N, btwn Liddell Ln & Baywood Ter - (0.32± Acre) - CO to PUD to Permit the Use of the Subject Property as a Food Truck Park, as Described in the Smoke in the…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8377&GUID=E481211B-F062-43BA-91E0-E104BBB54A87",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0, 820, 830, 834, 838 & 842 Barnett St, btwn Barnett St & Rushing St - (0.90± Acre) - RMD-A to PUD - MBRE of Jax, LLC & Charles O. Chupp, Sr. As Trustee of LKI Land Trust (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8376&GUID=8E2D1FFC-A6F2-4BD5-9B2F-FEBE3E9C2515",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0, 820, 830, 834, 838 & 842 Barnett St, btwn Barnett St & Rushing St - (0.90± Acre) - MDR to BP - MBRE of Jax, LLC &…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8375&GUID=B18EBB65-9BDC-4D69-8A1B-7E25529E827C",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 1090 Huron St, btwn 1st St W & Sophia St - (0.12± Acre) - RMD-D to CN - Travis S. Moss (R.E. # 049522-0000) (Appl L-6099-26C) (Dist. 9-Clark-Murray) (Nagbe) (LUZ) (PD & PC…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8374&GUID=A3E983E4-366A-4800-AA07-6F05CC5C4AE1",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 1090 Huron St, btwn 1st St W & Sophia St - (0.12± Acre) - MDR to NC - Travis Moss (R.E. # 049522-0000) (Appl #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8373&GUID=5283AD08-F7CE-4782-816F-B8A7218F0158",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0, 1144 & 1115 Pacetti St, & 0, 1040 & 1102 8th St, & 0, 1739 & 1743 Phoenix Ave, btwn Florida Ave & Franklin St - (3.37± Acres) - IL & CCG-2 to PUD, to Permit a Phased Mixed-Use…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8369&GUID=8E3CC215-7B7A-4055-922C-083247E24BE8",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 & 1144 Pacetti St & 1040 8th St, btwn Florida Ave & Franklin St - (2.67± Acres) - LI to CGC - Perfect Score Realty…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8368&GUID=27F59729-D6E7-41DE-B932-F0191FE0ADFC",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0, 4150 4282, 4518, 4534, 4536, 4560 & 4600 Yellow Water Rd, N of Normandy Blvd - (112.50± Acres) - ARG to PUD, to Permit Single-Family Dwellings, as Described in the Yellow Water…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8367&GUID=601D497F-9064-45D3-8782-77FDA8DE26B0",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 508 63rd St E, btwn Bloxham Ave & Northland St - (0.11± Acre) - CCG-1 to RMD-A - BCEL 10F, LLC (R.E. # 033806-0000) (Appl # L-6105-26C) (Dist. 10-Pittman) (Mehta) (LUZ) (PD & PC…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8446&GUID=E39608E5-C2E5-40C0-A218-E509CB610DEB",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 508 63rd St E, btwn Bloxham Ave & Northland St - (0.11± Acre) - CGC to MDR - BCEL 10F, LLC (R.E. # 033806-0000) (Appl #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8445&GUID=E6EF6219-ACBF-4C63-852C-E01ECD44A658",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD-Q Rezoning at 4782, 4788, 4800 & 4906 Yellow Water Rd, btwn Yellow Water Ln & Yellow Water Rd - (14.36± Acres) - AGR to RLD-60 - Yellow Water Pines, Inc. (R.E. # 002287-0020, 002287-0060…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8444&GUID=D4D165EB-3C10-407A-9300-036CBE5B90D7",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 4782, 4788, 4800 & 4906 Yellow Water Rd, btwn Yellow Water Ln & Yellow Water Rd - (14.36± Acres) - AGR to LDR - Yellow…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8443&GUID=35DF0605-0DE9-445B-A667-CF7868E119C4",
+          "status": "Enacted",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "ORD Adopting a Large-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0, 4150 4282, 4300, 4518, 4534, 4536, 4560 & 4600 Yellow Water Rd, N of Normandy Blvd - (160.23± Acres) - AGR to LDR -…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8366&GUID=EDFE8363-32A9-4FA7-8891-D0E031FDCBEF",
+          "status": "Enacted",
+          "date": "2026-08-25"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Bird Rd & 116, 122, 138, 210, 222, 250, 262, 280, 292, 324, 348, 410, & 412 Kirk Rd, E of Main St N btwn Park Ave & Bird Rd - (23.31± Acres) - RLD-120 to PUD, to Permit…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8516&GUID=C8D1B31B-4B62-44B0-BE7F-6A2720303747",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 426 McDuff Ave S, 3057 Hunt St, 0, 3044, 3050 Nolan St & 3055, 3061 Cecelia St, N of I-10, btwn Day Ave & McDuff Ave S - (6.42± Acres) - RLD-60 & CRO, CO & CCG-2 to PUD, to Permit…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8507&GUID=BD8CE33E-1508-4FE0-BF81-8DE86340ADF9",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 888 Franklin St, Btwn Franklin St & Van Buren St - (1.69± Acres) - RMD-D to PUD to Generally Permit Affordable Senior Housing Units, as Described in the Franklin Arms PUD, PUD…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8562&GUID=6EEB82EB-380F-4F46-911D-B3E87746C077",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 888 Franklin St, Btwn Franklin St & Van Burren St - (1.69± Acres) - MDR to HDR - JHA Franklin Arms, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8561&GUID=B83724F9-C4D6-4AC3-B1B0-E3DAB047DD0E",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 7401 Old Kings Rd S, Btwn Old Kings Rd S & Powers Ave - (12.41± Acres) - PBF-1 to PUD to Permit Multifamily Residential Dwellings Including Townhomes & Cottage Homes, as Described…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8560&GUID=03058331-E482-49CA-8061-86A3580BB6A2",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 7401 Old Kings Rd S, Btwn Old Kings Rd S & Powers Ave - (12.41± Acres) - PBF to MDR - Duval County School Board (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8559&GUID=F9312C57-C05D-4515-AA55-92A30FA8375D",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0, 4066, 4132 Atlantic Blvd & 1635, 1649, 1657, 1667 Arletha Rd, btwn Art Museum Drive Rd & Beach Blvd - (7.14± Acres) - PUD (2022-0534-E) to PUD, to Permit the Inclusion of Add’l…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8515&GUID=8D73BC32-90BF-47A9-B7EE-0587C2FC5B1D",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Village Ln, E of I-295 btwn Herlong Rd & Normandy Blvd - (19.38± Acres) - RMD-A to PUD, to Permit a Multi-Family Housing Dev with Multiple Bldgs, as Described in the Ragland…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8513&GUID=76A0DE33-75DE-4B47-82F7-4055A52A5673",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan by Changing the Future Land Use Designation at 505 Starratt Rd, btwn Starratt Rd & Perdue Rd - (1.82± Acres) - LDR to RPI…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8508&GUID=F4D6C206-238A-4A30-8A54-CD59344B5FB2",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Baymeadows Wy W, btwn Baymeadows Wy & I-95 - (7.64± Acres) - PUD (1974-577-E) to PUD, to Permit Multi-Family Residential Dev, as Described in the Baymeadows Wy W PUD, PUD Subject…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8499&GUID=F7A9443C-B132-45BA-B832-22230CE95248",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 12020 Dunn Creek Rd, btwn Dunn Creek Cemetery Rd & Bardin Rd - (1.92± Acres) - RR-Acre to RLD-50 - Eigger Enterprise, LLC (R.E. # 106490-0050) (Appl # Z-6763) (Dist. Dist.…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8449&GUID=CD0F4F58-07F0-4938-B81A-49CBDF44082E",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD-Q Rezoning at 0 Old Kings Rd, btwn Acree Rd & Plummer Rd - (5.7± Acres) - AGR to PUD, to Permit Single-family Dwellings, as Described in the Old Kings Rd Manufactured Home PUD - Sandcastle…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8184&GUID=AE26EE58-13F8-4236-B085-1EB35868CDB4",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "ORD Adopting a Small-Scale Amendmnt to the FLUM Series of the 2045 Comp Plan at 0 Old Kings Rd, btwn Acree Rd & Plummer Rd - (5.7± Acres) - AGR to LDR- Sandcastle Capital Holdings, LLC (R.E. #…",
+          "url": "https://jaxcityc.legistar.com/LegislationDetail.aspx?ID=8183&GUID=E65D34DC-66F6-456A-A718-B644A06FFE07",
+          "status": "Enacted",
+          "date": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "group:1ef5600f0d5bb04c",
+      "title": "3 housing supply actions in Madison, WI",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Madison, WI",
+      "date": "2026-08-28",
+      "status": "",
+      "url": "https://madison.legistar.com/LegislationDetail.aspx?ID=102164&GUID=3854DEB9-5587-48C7-8C74-E89ACCF7A668",
+      "summary": "Madison has three separate rezoning actions moving to public hearing this week, each advancing toward approval of new residential development. These include a planned development amendment at Wisconsin Place, an agricultural-to-residential rezoning at McDowell Drive enabling new traditional residential units, and a planned development amendment for Oakwood Village's University Woods senior living campus. Together they represent a steady pipeline of site-specific zoning changes across different council districts that will unlock new housing capacity.",
+      "significance": "A modest but meaningful multi-site rezoning push that incrementally expands Madison's buildable housing stock across three distinct neighborhoods.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-28",
+      "items": [
+        {
+          "title": "Wisconsin Place Rezoning",
+          "url": "https://madison.legistar.com/LegislationDetail.aspx?ID=102164&GUID=3854DEB9-5587-48C7-8C74-E89ACCF7A668",
+          "status": "Public Hearing",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "McDowell Dr Rezoning",
+          "url": "https://madison.legistar.com/LegislationDetail.aspx?ID=102163&GUID=27737B1F-76DC-4407-8AD3-49904C8CDF0D",
+          "status": "Public Hearing",
+          "date": "2026-08-28"
+        },
+        {
+          "title": "Oakwood Village University Woods Rezoning",
+          "url": "https://madison.legistar.com/LegislationDetail.aspx?ID=102003&GUID=64A36D93-FEA1-4101-AD13-E91F214F4333",
+          "status": "Council Public Hearing",
+          "date": "2026-08-27"
+        }
+      ]
+    },
+    {
+      "id": "digest:dbc298a16371988e",
+      "title": "Zone In Phase Two intent to rezone",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-08-27",
+      "status": "Passed",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=138331&GUID=9A436E91-0089-4AD5-94C9-0E31B4CFF537",
+      "summary": "Columbus City Council passed legislation declaring its intent to rezone certain properties from the old Title 33 zoning code to the new Title 34 2024 Zoning Code, as part of Phase Two of the city's 'Zone In' zoning modernization initiative. The measure was passed as an emergency ordinance, allowing implementation to proceed quickly. This step converts legacy zoning districts to the modernized code framework, which is intended to simplify development rules and support more housing production.",
+      "significance": "This is a meaningful procedural milestone for one of the largest U.S. cities undertaking comprehensive zoning code modernization, setting the stage for more housing-friendly development rules across rezoned parcels.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-28",
+      "items": []
+    },
+    {
+      "id": "digest:b810bad6ef6727ab",
+      "title": "Housing development: density bonus: student housing developments.",
+      "level": "state",
+      "source": "legiscan",
+      "source_label": "LegiScan (state legislature)",
+      "jurisdiction": "CA",
+      "date": "2026-08-25",
+      "status": "Enrolled",
+      "url": "https://legiscan.com/CA/bill/AB2480/2025",
+      "summary": "California legislators passed AB 2480, amending Section 65915 of the Government Code to expand density bonus incentives specifically for student housing developments. The bill has been enrolled, meaning it now awaits the Governor's signature to become law. By clarifying and extending density bonus eligibility to student housing, the measure removes a zoning obstacle that has historically slowed construction near universities and colleges.",
+      "significance": "This is a moderate but meaningful win for housing supply, easing regulatory barriers to student housing construction across California's college towns and university-adjacent neighborhoods.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-28",
+      "items": []
+    },
+    {
+      "id": "digest:956290c427463a1d",
+      "title": "Rezoning – 901 S Caton Avenue FOR the purpose of changing the zoning for the property known as 901 S Caton Avenue (Block 2108C, Lot 001), as outlined in red on the accompanying plat, from the OR-2…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Baltimore, MD",
+      "date": "2026-08-24",
+      "status": "Enacted",
+      "url": "https://baltimore.legistar.com/LegislationDetail.aspx?ID=10508&GUID=8959DFD0-D9B3-44F2-BC50-4486D960396F",
+      "summary": "Baltimore's City Council enacted a rezoning of 901 S Caton Avenue from the OR-2 (Office-Residential) district to the C-2 (Commercial) district. The change expands the range of permitted commercial uses on the parcel, potentially enabling redevelopment or new business activity. This is a routine but concrete land-use action that removes prior restrictions on the site.",
+      "significance": "A modest but tangible zoning change that could unlock commercial redevelopment on a single parcel, relevant mainly to the property owner and surrounding Caton Avenue corridor.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-28",
+      "items": []
+    },
+    {
+      "id": "digest:b9bc42cc2fb2a7f9",
+      "title": "Amend City Code - Ordinance Adoption - Rezoning Application PHO-1-26--Z-92-23-8 - Southeast Corner of 19th Avenue and Baseline Road (Ordinance G-7535) - District 8",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-08-20",
+      "status": "Agenda Ready - Planning & Development Department",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=35663&GUID=E427C8A7-D4E7-461C-87C5-197EA4720498",
+      "summary": "The Phoenix City Council is set to adopt Ordinance G-7535, rezoning a parcel at the southeast corner of 19th Avenue and Baseline Road in District 8 to allow denser development. This rezoning action, part of application PHO-1-26--Z-92-23-8, clears a regulatory hurdle for new housing to be built on the site.",
+      "significance": "A modest but concrete local win that removes a zoning barrier to new housing construction in a specific Phoenix neighborhood.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-21",
+      "items": []
+    },
+    {
+      "id": "digest:772b1b11d138914e",
+      "title": "Rezoning #Z20-034, 2700 E. 6TH AVE. (43219)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-08-19",
+      "status": "Second Reading",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=137855&GUID=F67A3EC6-E174-4DC6-ABAC-2899D681BF36",
+      "summary": "Columbus City Council is considering rezoning a 0.87-acre parcel at 2700 E. 6th Ave. from Manufacturing and Apartment Residential districts to Limited Manufacturing District, now on second reading. This clears a zoning path for the site's redevelopment, aligning land use rules with the intended project. The measure has not yet reached final passage.",
+      "significance": "A modest but concrete local zoning change that removes a regulatory hurdle for redevelopment of a small parcel in Columbus's near-east side.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-21",
+      "items": []
+    },
+    {
+      "id": "digest:888bae24c18dd6ba",
+      "title": "Public Hearing and Ordinance Adoption - Rezoning Application Z-SP-5-23-7 - Southwest Corner of 15th Avenue and Jackson Street (Ordinance G-7167)",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Phoenix, AZ",
+      "date": "2026-08-11",
+      "status": "Passed",
+      "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=27023&GUID=424DB530-4C00-4CAF-A84A-4A6707005878",
+      "summary": "The Phoenix City Council adopted Ordinance G-7167, rezoning a parcel at the southwest corner of 15th Avenue and Jackson Street following a public hearing on rezoning application Z-SP-5-23-7. The change allows for higher-density development on the site than previously permitted. This is a routine but meaningful step in enabling more housing units to be built in the area.",
+      "significance": "A modest but concrete local zoning change that removes a legal barrier to denser housing construction near downtown Phoenix, benefiting future residents and developers seeking infill projects.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-15",
+      "items": []
+    },
+    {
+      "id": "digest:400b01183e157421",
+      "title": "To declare this Council’s intention to amend the Zoning Map by rezoning certain properties from Title 33 Zoning Code district designations to new Title 34 2024 Zoning Code district designations, and…",
+      "level": "local",
+      "source": "legistar",
+      "source_label": "Legistar (municipal)",
+      "jurisdiction": "Columbus, OH",
+      "date": "2026-08-07",
+      "status": "Passed",
+      "url": "https://columbus.legistar.com/LegislationDetail.aspx?ID=129785&GUID=770C0057-B249-4E70-8E12-A01E696FF36F",
+      "summary": "Columbus City Council passed legislation declaring its intent to rezone certain properties from the old Title 33 zoning code to the new Title 34 2024 Zoning Code, part of the city's broader zoning reform effort. The measure was passed as an emergency, allowing implementation to proceed without the standard waiting period. This is a procedural but necessary step toward applying Columbus's modernized zoning framework, which is designed to enable more housing development citywide.",
+      "significance": "A modest but meaningful administrative step that helps operationalize Columbus's zoning code modernization, which underpins the city's broader push to increase housing supply.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-08-08",
+      "items": []
+    }
+  ]
+}
