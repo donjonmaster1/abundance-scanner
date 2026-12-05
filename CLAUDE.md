@@ -241,7 +241,7 @@ them bare in new code paths.
 
 - **`src/publish/wins_export.py`** (added 2026-12-04) — merges each run's
   digest entries into `exports/wins.json`, the machine-readable feed the
-  Abundance Hub website pulls (hub repo `donjonmaster1/abundance-cornucopia`,
+  The Cornucopia website pulls (hub repo `donjonmaster1/abundance-cornucopia`,
   `scripts/fetch-wins.ts`, daily via a `SCANNER_TOKEN` read-only secret).
   The JSON format is documented in the module docstring and is the contract
   between the repos; bump `SCHEMA_VERSION` on breaking changes. Called after
@@ -360,5 +360,5 @@ free on a public repo (unlimited Actions minutes) and trivially within the
   domain, verified in Resend). Only one subscriber so far
   (`ate20@georgetown.edu`) — add more by editing `config/subscribers.yaml`
   and pushing. See Stage 3 notes above.
-- **Static site (v2)**: superseded by the Abundance Hub site, which shows
+- **Static site (v2)**: superseded by The Cornucopia site, which shows
   wins from `exports/wins.json` (see Stage 3 notes).

@@ -1,4 +1,4 @@
-"""Machine-readable export of published wins for the Abundance Hub website.
+"""Machine-readable export of published wins for The Cornucopia website.
 
 Writes exports/wins.json: every digest entry ever published, newest first,
 merged with the previous file so it accumulates across runs. The hub repo
@@ -213,7 +213,7 @@ def backfill(digests_dir: Path = DIGESTS_DIR, path: Path = EXPORT_PATH) -> Path:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Export wins for the Abundance Hub site.")
+    parser = argparse.ArgumentParser(description="Export wins for The Cornucopia site.")
     parser.add_argument("--backfill", action="store_true", help="Rebuild from digests/*.md")
     args = parser.parse_args()
     if args.backfill:
