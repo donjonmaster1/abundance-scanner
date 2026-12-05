@@ -28,6 +28,8 @@ state_capacity:
   - federal hiring
   - civil service
   - federal procurement
+  - federal contracting
+  - skills-based hiring
 
 housing_supply:
   - zoning
