@@ -1,7 +1,61 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:39:48Z",
+  "generated_at": "2026-12-12T07:31:51Z",
   "wins": [
+    {
+      "id": "fedreg:2026-25056",
+      "title": "Notice of Final Guidance for Preferred Loan Sizing for Transit-Oriented Development Projects Under the Railroad Rehabilitation and Improvement Financing Program and Transportation Infrastructure Finance and Innovation Act Program",
+      "level": "federal",
+      "source": "federal_register",
+      "source_label": "Federal Register",
+      "jurisdiction": "US Federal — Transportation Department, Transportation Department",
+      "date": "2026-12-10",
+      "status": "Notice",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25056/notice-of-final-guidance-for-preferred-loan-sizing-for-transit-oriented-development-projects-under",
+      "summary": "The U.S. DOT's Build America Bureau has finalized guidance establishing a preferred maximum loan sizing methodology for transit-oriented development projects financed through the RRIF and TIFIA credit programs. The guidance responds to public comments on an April 2026 proposal and gives developers and transit agencies clearer, more predictable terms for structuring federal infrastructure loans tied to housing and mixed-use development near transit. This reduces uncertainty and transaction costs for TOD projects seeking federal credit assistance.",
+      "significance": "A moderately significant technical clarification that should make it easier for developers and transit agencies to secure federal financing for transit-oriented housing and mixed-use projects.",
+      "categories": [
+        "housing_supply"
+      ],
+      "digest_date": "2026-12-12",
+      "items": []
+    },
+    {
+      "id": "congress:119-hr-5235:law",
+      "title": "H.R. 5235: Skills-Based Federal Contracting Act of 2025",
+      "level": "federal",
+      "source": "congress",
+      "source_label": "Congress.gov (federal bill)",
+      "jurisdiction": "US Congress",
+      "date": "2026-12-09",
+      "status": "Became law",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5235",
+      "summary": "This new law bars federal contract solicitations from requiring minimum education levels for contractor personnel unless a contracting officer specifically justifies the need. OMB must issue guidance encouraging agencies to consider skills and experience as alternatives to degree requirements. The goal is to widen the pool of qualified contractors and speed up procurement by removing arbitrary credentialing barriers.",
+      "significance": "A modest but concrete procurement reform that could speed federal contracting and expand the eligible workforce by cutting unnecessary degree gatekeeping.",
+      "categories": [
+        "state_capacity"
+      ],
+      "digest_date": "2026-12-12",
+      "items": []
+    },
+    {
+      "id": "legiscan:2115103",
+      "title": "Contracting and Procurement Reform Amendment Act of 2026",
+      "level": "state",
+      "source": "legiscan",
+      "source_label": "LegiScan (state legislature)",
+      "jurisdiction": "DC",
+      "date": "2026-12-08",
+      "status": "Enrolled",
+      "url": "https://legiscan.com/DC/bill/B26-0594/2025",
+      "summary": "The DC Council enrolled a bill requiring the Office of Contracting and Procurement to build a single consolidated procurement portal replacing the District's fragmented systems, while relocating and strengthening the Office of the Ombudsman of Contracting and Procurement with expanded enforcement powers under the City Administrator. The bill also creates a pay-for-performance program for contracting staff. These changes aim to streamline how DC agencies buy goods and services and increase oversight of procurement practices.",
+      "significance": "A meaningful administrative reform that could speed up and improve accountability in DC government contracting, benefiting vendors, agencies, and taxpayers who rely on efficient public procurement.",
+      "categories": [
+        "state_capacity"
+      ],
+      "digest_date": "2026-12-12",
+      "items": []
+    },
     {
       "id": "digest:8dcbacf5eba01bc7",
       "title": "On the message and communication, received on August 9, 2023, Docket #1293, from the City Clerk of the filing by the Boston Planning and Development Agency regarding inclusionary zoning changes to…",
